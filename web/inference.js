@@ -7,8 +7,9 @@
   // \s differs, so e.g. "١٢٣" or "josé@correo.es" were tokenised differently in the
   // browser and its scores drifted from the Python model by up to 0.02.
   const W = '[\\p{L}\\p{N}_]';
-  const S = '[\\t\\n\\v\\f\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]';
-  const NS = S.replace('[', '[^');
+  const SPACES = '\\t\\n\\v\\f\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000';
+  const S = `[${SPACES}]`;
+  const NS = `[^${SPACES}]`;
   const B = `(?:(?<=${W})(?!${W})|(?<!${W})(?=${W}))`;
   const URL = new RegExp(`https?:\\/\\/${NS}+|www\\.${NS}+`, 'gu');
   const EMAIL = new RegExp(`${B}[\\p{L}\\p{N}_.+-]+@[\\p{L}\\p{N}_.-]+\\.[a-z]{2,}${B}`, 'gu');
