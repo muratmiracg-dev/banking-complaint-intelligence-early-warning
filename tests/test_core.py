@@ -1,4 +1,5 @@
 import json
+import re
 import tempfile
 import unittest
 from pathlib import Path
@@ -167,6 +168,21 @@ class ArtifactTests(unittest.TestCase):
 
     def test_published_artifacts_agree(self):
         self.assertTrue(validate_artifacts())
+
+    def test_browser_parity_fixtures_match_python(self):
+        # tests/test_inference.cjs checks the browser against these fixtures, so they must
+        # be exactly what the Python preprocessing and model produce.
+        cases = json.loads((ROOT/'tests/tokenization_cases.json').read_text(encoding='utf-8'))
+        self.assertGreater(len(cases), 300)
+        for case in cases:
+            self.assertEqual(re.findall(r'(?u)\b\w\w+\b', clean_text(case['text'])), case['tokens'])
+        self.assertTrue(any(re.search(r'[^\x00-\x7f]', case['text']) for case in cases))
+        for case in json.loads((ROOT/'tests/inference_cases.json').read_text(encoding='utf-8')):
+            result = infer(self.model, case['text'])
+            for target in ['product', 'issue']:
+                self.assertEqual(result[target]['label'], case['expected'][target]['label'])
+                self.assertAlmostEqual(result[target]['confidence'], case['expected'][target]['confidence'], places=12)
+                self.assertEqual(result[target]['review'], case['expected'][target]['review'])
 
     def test_inference_is_numeric_and_explained(self):
         result=infer(self.model,'My credit card was charged twice for the same purchase and the merchant refused to refund the duplicate payment.')

@@ -997,5 +997,50 @@
         ]
       }
     }
+  },
+  {
+    "text": "My credit card was charged twice for the same purchase ١٢٣ and the bank refused to refund the money",
+    "expected": {
+      "product": {
+        "label": "Credit card",
+        "confidence": 0.8763510813953559,
+        "review": false
+      },
+      "issue": {
+        "label": "Problem with a purchase shown on your statement",
+        "confidence": 0.36982095411186544,
+        "review": true
+      }
+    }
+  },
+  {
+    "text": "I sent a wire transfer to josé@correo.es and the money never arrived, the bank will not investigate",
+    "expected": {
+      "product": {
+        "label": "Money transfer, virtual currency, or money service",
+        "confidence": 0.819723035681896,
+        "review": false
+      },
+      "issue": {
+        "label": "Other issue",
+        "confidence": 0.6149523542372788,
+        "review": false
+      }
+    }
+  },
+  {
+    "text": "Bank closed my checking account without notice xxé and kept my deposit for weeks without explanation",
+    "expected": {
+      "product": {
+        "label": "Checking or savings account",
+        "confidence": 0.9325569632784669,
+        "review": false
+      },
+      "issue": {
+        "label": "Managing an account",
+        "confidence": 0.3739126522306283,
+        "review": true
+      }
+    }
   }
 ]

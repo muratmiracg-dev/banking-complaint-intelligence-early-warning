@@ -38,7 +38,7 @@ Two separate models predict the consumer-selected product and issue labels using
 
 Routing thresholds are the lowest tested score between 0.35 and 0.90 with validation accuracy at least 75% and at least 30 accepted examples. If no threshold qualifies, the fallback is 0.95. Scores are **not calibrated correctness probabilities**. For the issue model, the selected score is 0.60: only about 9.9% of Q4 rows pass it. Their 88.2% accuracy does not describe the other 90.1% of rows. All outputs remain suggestions for human review.
 
-The portable browser model stores vocabulary, IDF and logistic coefficients as JSON. It implements the same TF-IDF normalization and softmax. Python/sklearn and JavaScript consistency are checked; inference does not require a remote model API. Individual term contributions explain the selected class logit, not causality.
+The portable browser model stores vocabulary, IDF and logistic coefficients as JSON. It implements the same TF-IDF normalization and softmax. Python/sklearn and JavaScript consistency are checked, including a 316-case Unicode tokenisation fixture (`tests/tokenization_cases.json`): the browser reproduces Python's Unicode-aware `\d`, `\w`, `\b` and `\s` rather than JavaScript's ASCII-only classes; inference does not require a remote model API. Individual term contributions explain the selected class logit, not causality.
 
 ## Topic discovery
 

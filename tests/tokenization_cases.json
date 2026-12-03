@@ -1,0 +1,2371 @@
+[
+{
+"text": "Card \u0661\u0662\u0663 charged",
+"tokens": [
+"card",
+"charged"
+]
+},
+{
+"text": "fee \uff11\uff12\uff13 twice",
+"tokens": [
+"fee",
+"twice"
+]
+},
+{
+"text": "mail jos\u00e9@correo.es now",
+"tokens": [
+"mail",
+"now"
+]
+},
+{
+"text": "xx\u00e9 xx \u00e9xx XXXX",
+"tokens": [
+"xx\u00e9",
+"\u00e9xx"
+]
+},
+{
+"text": "a.b@c.org.",
+"tokens": []
+},
+{
+"text": "_x_ __ ab",
+"tokens": [
+"_x_",
+"__",
+"ab"
+]
+},
+{
+"text": "visit https://bank.example/a\u001cb today",
+"tokens": [
+"visit",
+"today"
+]
+},
+{
+"text": "tab\u0085sep words",
+"tokens": [
+"tab",
+"sep",
+"words"
+]
+},
+{
+"text": "zero\u200bwidth joiner",
+"tokens": [
+"zero",
+"width",
+"joiner"
+]
+},
+{
+"text": "caf\u00e9 cr\u00e8me br\u00fbl\u00e9e",
+"tokens": [
+"caf\u00e9",
+"cr\u00e8me",
+"br\u00fbl\u00e9e"
+]
+},
+{
+"text": "\u01c5emal \u216b \u00bd \u00b2nd",
+"tokens": [
+"\u01c6emal",
+"\u00b2nd"
+]
+},
+{
+"text": "\u03a3\u0391\u03a3 \u039f\u0394\u039f\u03a3",
+"tokens": [
+"\u03c3\u03b1\u03c2",
+"\u03bf\u03b4\u03bf\u03c2"
+]
+},
+{
+"text": "\u0130stanbul \ufb01le",
+"tokens": [
+"stanbul",
+"\ufb01le"
+]
+},
+{
+"text": "e\u0301clair re\u0301sume\u0301",
+"tokens": [
+"clair",
+"re",
+"sume"
+]
+},
+{
+"text": "\ufeffbom start",
+"tokens": [
+"bom",
+"start"
+]
+},
+{
+"text": "ok\u3000wide\u2003space",
+"tokens": [
+"ok",
+"wide",
+"space"
+]
+},
+{
+"text": "@mail.com1www.jos\u00e9\u0903\u00a0\u0085\ufeffwww.3\u03c3\u03a3\u00ba\ufeff\u2003\u0663\u0662\u00aa\u03a3X\u0085@\u00dfz0\u00ba.org\u00b2\u0663",
+"tokens": [
+"mail",
+"com",
+"\u00aa\u03c3x",
+"\u00dfz",
+"org\u00b2"
+]
+},
+{
+"text": "\u0661\ufb01\n",
+"tokens": []
+},
+{
+"text": "\uff11\u01c5\u0662\uff11\u0130\u0662ahttps://\u200byxc\u03c3.org_\u0661b\u0903\u00a0/\u00853https://\u03c3\u200b\u00f1\u0663-\u3000",
+"tokens": []
+},
+{
+"text": "\uff12",
+"tokens": []
+},
+{
+"text": "\u00a0\uff11+\u001c1jos\u00e9",
+"tokens": [
+"jos\u00e9"
+]
+},
+{
+"text": "\u00bd./\u0301\u00f1\ufeff",
+"tokens": []
+},
+{
+"text": "by2\u0903X\nXwww.-\ty\u01c4bwww.\uff13a\u03c2\u03c2jos\u00e9",
+"tokens": [
+"by",
+"y\u01c6b"
+]
+},
+{
+"text": "\u2003\t\ufb01\u00bd",
+"tokens": [
+"\ufb01\u00bd"
+]
+},
+{
+"text": "\u001cy2\u0663\u03c3\u0903\uff13+:z@:a\u01c4\u001c\u0301jos\u00e9\u00c9\u00e9_\u00bdXax\u00a0\u00ba",
+"tokens": [
+"a\u01c6",
+"jos\u00e9\u00e9\u00e9_\u00bdxax"
+]
+},
+{
+"text": "\u03a3\uff131\u03c3\u0085\ufeff\u03c3\u216b\u0903\u00e9\u001c\uff11\t\u00c9\n\u001c\u03c2a+@mail.com\ufb01\ufb01\u00ba3@.orgb\u03c2\u03a3\nwww.\u0661",
+"tokens": [
+"\u03c3\u217b",
+"\u03c2a",
+"mail",
+"com\ufb01\ufb01\u00ba",
+"orgb\u03c2\u03c2"
+]
+},
+{
+"text": "Xc\u00df\u03c2\u0085.a\u0903\u0662:https://-\tyyz\u03c23\u0663_a\u0661  \u0662\u00a0\u00e9\u01c43\u2003https://2\u00e9@mail.com\t\u03a3\u0663",
+"tokens": [
+"xc\u00df\u03c2",
+"yyz\u03c2",
+"_a",
+"\u00e9\u01c6"
+]
+},
+{
+"text": "@XXXX\u00f1http://\u0662_\u216b\u03c3\u0130\u01c5",
+"tokens": [
+"xxxx\u00f1"
+]
+},
+{
+"text": "\u03c3\uff13\u00c6\u00d8\u00c5\t.org\u2003\u0661z\u001cxXXc\ufeff\u01c4._\u01c5\u00bd\n.\u001chttp://xx\u0661\u3000-\u200b\u03a3jos\u00e9\u216b\ufb01y\u00e9\u00f1\u2003",
+"tokens": [
+"\u00e6\u00f8\u00e5",
+"org",
+"xxxc",
+"_\u01c6\u00bd",
+"\u03c3jos\u00e9\u217b\ufb01y\u00e9\u00f1"
+]
+},
+{
+"text": "\uff11www.\u0662\u0662y+\u03c2XXXXXXXX\u03c2\u01c5by+\u001c\u0085_xc\u03a3- \u200b2\ufb01\u00e9z \u00e9xx\u0085\ufb01:\uff12\u216b\u00b2",
+"tokens": [
+"_xc\u03c2",
+"\ufb01\u00e9z",
+"\u00e9xx",
+"\u217b\u00b2"
+]
+},
+{
+"text": "3\u00c6\u00d8\u00c5\u00e93cjos\u00e9b\u2003XXXX \u00b2@\u01c4cb\u0661\u0663y\u2003y\u216b@/\u00e9yy\u00850 \u01c5cxxjos\u00e9\u01c5",
+"tokens": [
+"\u00e6\u00f8\u00e5\u00e9",
+"cjos\u00e9b",
+"\u01c6cb",
+"y\u217b",
+"\u00e9yy",
+"\u01c6cxxjos\u00e9\u01c6"
+]
+},
+{
+"text": "\u00aa\u01c4XXXX: z\uff13\u2003xx",
+"tokens": [
+"\u00aa\u01c6xxxx"
+]
+},
+{
+"text": "@mail.comwww.\u001c\u00c6\u00d8\u00c5\u00aa",
+"tokens": [
+"mail",
+"comwww",
+"\u00e6\u00f8\u00e5\u00aa"
+]
+},
+{
+"text": "@mail.com\u3000",
+"tokens": [
+"mail",
+"com"
+]
+},
+{
+"text": "a\u0662\uff12\t\t3a\u0661yzz\u0663\u00c9..org\u001c\u216b:\tjos\u00e9\u01c5\u00b23\u00a0\u0085\u00a0https://0z\u200b\u0301\ufeffb@\u0661z\u2003",
+"tokens": [
+"yzz",
+"org",
+"jos\u00e9\u01c6\u00b2"
+]
+},
+{
+"text": "\u00f1\u01c4",
+"tokens": [
+"\u00f1\u01c6"
+]
+},
+{
+"text": "\u3000\u0903\u0662\uff12XXXX\u3000.xx",
+"tokens": [
+"xxxx"
+]
+},
+{
+"text": " ",
+"tokens": []
+},
+{
+"text": "\u00df\uff13\u0662\u03c3\u200b\u0130\u0301xx:\uff12jos\u00e9\u0085\u3000xx_/\n\uff12.\u03c3",
+"tokens": [
+"jos\u00e9",
+"xx_"
+]
+},
+{
+"text": "\u00ba\u00ba\u0301XXXX\u03c3.org\u03c2\t\u00f13XXXX/\u03c2\u00e9\u00e9\u3000 https://xxwww.c\u00bdy\u00c6\u00d8\u00c5\ufb01+http://\u0130",
+"tokens": [
+"\u00ba\u00ba",
+"xxxx\u03c3",
+"org\u03c2",
+"xxxx",
+"\u03c2\u00e9\u00e9"
+]
+},
+{
+"text": "\u0085\u2003+jos\u00e9\u03c2https://\u001c\t",
+"tokens": [
+"jos\u00e9\u03c2https"
+]
+},
+{
+"text": "\u3000\uff13/\u00bdhttps://https://\ufb01\u0662\u0085/yhttps://c+@mail.com\u0661c\uff13\u00bd+2 @\uff11\u00aa2b\uff11\u00e9\n\u00a0\u03c3b\u0903",
+"tokens": [
+"\u03c3b"
+]
+},
+{
+"text": "_\u0903\u00df\u00aax\ufb01\u0663\u00c9\u0085X\u06630\uff11\u0663\u00ba \u01c4y",
+"tokens": [
+"\u00df\u00aax\ufb01",
+"\u01c6y"
+]
+},
+{
+"text": "\u03c3http://\u2003.\u03a3\u00bda\u0301\u20030\u00bdc\u03a3",
+"tokens": [
+"\u03c3http",
+"\u03c3\u00bda",
+"\u00bdc\u03c2"
+]
+},
+{
+"text": "+\u0903 0\u00b2\u00c6\u00d8\u00c5\u200b\ufeff\u0662\u0301\u0130\nwww.\u00aa\u00b2",
+"tokens": [
+"\u00b2\u00e6\u00f8\u00e5"
+]
+},
+{
+"text": "z\u001cjos\u00e9xx\u216b\t\u00e9\u0085\u00a0\u03c3\u0663.orgXXXXa\t",
+"tokens": [
+"jos\u00e9xx\u217b",
+"orgxxxxa"
+]
+},
+{
+"text": "2\uff11.org\ufeff\u00aahttp://\u00c6\u00d8\u00c5:\u00a0/\uff11\ufb01\u03c2X\u216b@mail.comhttp://\u00ba\uff11jos\u00e9\u00bd\u00c9\u03c2_xx\t\ufb01z\ufb01@0\ufb01\u00aajos\u00e9/.",
+"tokens": [
+"org",
+"\ufb01z\ufb01",
+"\ufb01\u00aajos\u00e9"
+]
+},
+{
+"text": " \ufeff",
+"tokens": []
+},
+{
+"text": "c\u0085:1\u001c\u0903",
+"tokens": []
+},
+{
+"text": "\u3000XXXXb\u03c2\u00ba@mail.comy\u001f\u00bac\u03a30:\uff13\u00aaXXXX\u00e9\u2003",
+"tokens": [
+"\u00bac\u03c2",
+"\u00aaxxxx\u00e9"
+]
+},
+{
+"text": "\u200bxx\u216b\u200bhttps://\uff13\u00b2\u0085\u00c6\u00d8\u00c5.org",
+"tokens": [
+"xx\u217b",
+"\u00e6\u00f8\u00e5",
+"org"
+]
+},
+{
+"text": "3\u00c6\u00d8\u00c5\u00b2z\u0301\u00f1\u0085\u200b1-https://\u216b1\u0663\u0130\u200b\ufeffhttps://XXXX1.@\uff12\t\u01c4www.@mail.comxx\u0662\u03c2@www.",
+"tokens": [
+"\u00e6\u00f8\u00e5\u00b2z"
+]
+},
+{
+"text": "\u01c40\u200b+2\u3000\u03c3\u001c0\u00c9",
+"tokens": []
+},
+{
+"text": "a\u0661\tb0\ufb01c\u200bXXXX\n0\u00ba2\u00c9\u3000z\u00b2\u0130yjos\u00e90\u00a0\u001cXXXX\u01c4\u00bajos\u00e9\n+_\u2003\u3000\u00e9",
+"tokens": [
+"\ufb01c",
+"z\u00b2i",
+"yjos\u00e9",
+"xxxx\u01c6\u00bajos\u00e9"
+]
+},
+{
+"text": "\u001fxxhttp://jos\u00e9xxXXXX\u2003\u200b/X\u03c3\u001c\u0662bjos\u00e9.\u00e9\u00b2\u0903\ufb01bc",
+"tokens": [
+"x\u03c3",
+"bjos\u00e9",
+"\u00e9\u00b2",
+"\ufb01bc"
+]
+},
+{
+"text": "\u00df\u00f1a\uff13-/\u216b _\u0662\u3000X\u3000",
+"tokens": [
+"\u00df\u00f1a"
+]
+},
+{
+"text": "\u00c9www.\ufeff\u0662.\u00bd\u03c3\u00b2\u200b.org\u001fb\t\u0663\u001chttp://\u200b\u0662\u01300\u03c2@mail.com\u06630\u0663\u03c2\u200b\u03c2www.0\u06623www.\u00e9\u00f1XXXX\u01c5\u0663",
+"tokens": []
+},
+{
+"text": "xx\u03a3/\u0661/xxjos\u00e9\u03c3\u03c2\u0903\u03c3.orgX\u00e9.org_\u00e9\u216bz.\tX\u001f",
+"tokens": [
+"xx\u03c2",
+"xxjos\u00e9\u03c3\u03c2",
+"orgx\u00e9",
+"org_\u00e9\u217bz"
+]
+},
+{
+"text": "0\u00aa\u00bd\u00e9\u03c3\n\u0663\uff13\u00babX\u03c32\uff13 XXXXhttp://\u01c4 \u00c9\u00bd\ufeff\u0663\u0301:\ufeff\uff13",
+"tokens": [
+"\u00aa\u00bd\u00e9\u03c3",
+"\u00babx\u03c3",
+"\u00e9\u00bd"
+]
+},
+{
+"text": "\u00bay\u2003Xbc\u03011\u0662\ufeffxx2\u2003",
+"tokens": [
+"\u00bay",
+"xbc",
+"xx"
+]
+},
+{
+"text": "\u03c3\u03a3\u00c9\u03c2\u03a3https://\u0130-jos\u00e9\uff13",
+"tokens": [
+"\u03c3\u03c3\u00e9\u03c2\u03c3"
+]
+},
+{
+"text": "3x\u00e9\u00c6\u00d8\u00c5\uff13\u00a0y",
+"tokens": [
+"x\u00e9\u00e6\u00f8\u00e5"
+]
+},
+{
+"text": "/\n\u00a0\u001f\ufeff \u001f",
+"tokens": []
+},
+{
+"text": "\u0661 a\u0663\u00b2cwww.\u03c3\u03a3\u001c\u00a0 \u01c5 ",
+"tokens": [
+"\u00b2c"
+]
+},
+{
+"text": "XXXX\u03c3\u0661\u0130X\ufeff\u00aaa/xxz\u00bahttps://\u00bd.org@mail.comXXXX\u0663\u00c6\u00d8\u00c5\n2\u0661\u03c3\ufeff3\ufb01",
+"tokens": [
+"xxxx\u03c3",
+"\u00aaa",
+"xxz\u00ba"
+]
+},
+{
+"text": "\u00ba\u0301.+XXXX\u00c9\u01c5\u01c5\u0903\u0130http://jos\u00e9\n\u00e9xx:.org0\u00b2 \u0903\u001f",
+"tokens": [
+"xxxx\u00e9\u01c6\u01c6",
+"\u00e9xx",
+"org"
+]
+},
+{
+"text": "\n\u03c2\u216b\u03a3y\u00ba:@\u2003Xa.org",
+"tokens": [
+"\u03c2\u217b\u03c3y\u00ba",
+"xa",
+"org"
+]
+},
+{
+"text": "\u0663xx\u0662x\u00f1+\u00c6\u00d8\u00c5\u01c4\uff12@:\u03c2\uff12\n2\u03a30y\t\ufeff\u3000\uff11\u03c2",
+"tokens": [
+"xx",
+"x\u00f1",
+"\u00e6\u00f8\u00e5\u01c6"
+]
+},
+{
+"text": "\u0301\n\ufb012b\u00c9\u0662X",
+"tokens": [
+"b\u00e9"
+]
+},
+{
+"text": ".\u0085\n\ufeffx\u0301\u03c3\uff11\taX..+xx:",
+"tokens": [
+"ax"
+]
+},
+{
+"text": "0\ufeff\u001c\u01c4\u200b2www.X\u0663\u0085\u00ba\uff11y1\u0661\uff12\u0301\u01c4c\tjos\u00e9\u00c6\u00d8\u00c5\u0130\t\u2003\ufb01\u0130www.\u30000\u0662\u0661x\u001f\u00c6\u00d8\u00c5\u3000",
+"tokens": [
+"\u01c6c",
+"jos\u00e9\u00e6\u00f8\u00e5i",
+"\ufb01i",
+"www",
+"\u00e6\u00f8\u00e5"
+]
+},
+{
+"text": "-\u200b\n\u0661@ \u200b-\u2003\uff11+1jos\u00e9-\uff12\u00bd\u01c5-ba\u0903_3c\u0663\u0130\u001c",
+"tokens": [
+"jos\u00e9",
+"\u00bd\u01c6",
+"ba"
+]
+},
+{
+"text": "xxx/\u01c5\nx3\u216b\u00c6\u00d8\u00c5/y\u00baxx\u00f1\u001f\u216b\u2003.\ufb01\u0301_c\u200bXjos\u00e9",
+"tokens": [
+"\u217b\u00e6\u00f8\u00e5",
+"y\u00baxx\u00f1",
+"_c",
+"xjos\u00e9"
+]
+},
+{
+"text": "\u00df\ufb01\u01c4http://_\u0661\u00bd\u00c9x\u0662\u001c\u00a0\u00c9\u03c2@mail.comx \u200b\u00df\u00c9 \u0085\u00e9\uff12\u001c\u00a0\u0661.\u06633",
+"tokens": [
+"\u00df\ufb01\u01c6",
+"\u00df\u00e9"
+]
+},
+{
+"text": " \u0903\u01c5\u200bhttp://\u00e9\u00c6\u00d8\u00c5-\u216b\u00e9_\u2003\u00c9\ufeffxx@\u00aa\ufeff\u0662www. ++\u0662\uff13\u216b2",
+"tokens": [
+"www"
+]
+},
+{
+"text": "\u03c3\u0663+\u0301_\u03c3\u00c6\u00d8\u00c5_\ufeff\ufb01\uff11XXXX\u03c3.org\uff13c\u0663xa+.\u001fb\u0662cX\u00f10+y\u0301zXXXX\uff13\u01301_\u0663",
+"tokens": [
+"_\u03c3\u00e6\u00f8\u00e5_",
+"xxxx\u03c3",
+"org",
+"xa",
+"cx\u00f1",
+"zxxxx"
+]
+},
+{
+"text": "\u2003\u2003 \u03c2::\u3000\u01c5\u00e9https://@mail.comy\u00ba\u00c9\u0085\u00bahttp://\u0662https://\u0903\u0903\u03c2\u0085\u001f",
+"tokens": [
+"\u01c6\u00e9"
+]
+},
+{
+"text": "\t\u00ba\u00df \u00df\uff11https://\u0661/-1\u0301\u01c5http://XXXX\u03a3\u001f",
+"tokens": [
+"\u00ba\u00df"
+]
+},
+{
+"text": "3X\u00a0.org/z0z\u001f22\u3000http://\uff13\u00a0@http://\u0903ay@\u03c2XXXX\uff12",
+"tokens": [
+"org"
+]
+},
+{
+"text": "z\u00b2@\u3000\u216b\u0301\u00b2/-.org\u00df\u00f1 \uff12\u216b/ XXXX\u00c9/\u00bd\u00852\u0661XXXXxx\u00c6\u00d8\u00c5\uff13XXXX+\u0085\u200b\u00ba@\u00a0/\u00f1\n\u01c4",
+"tokens": [
+"z\u00b2",
+"org\u00df\u00f1",
+"xxxx\u00e9",
+"xxxxxx\u00e6\u00f8\u00e5",
+"xxxx"
+]
+},
+{
+"text": "_z https:// b \uff13\n3\t\u00aa\u03c3\u01c52 \u00ba\t0\u00dfhttps://32\u03a3\u03a3z\u0301\u00a0.orgwww.-\u00bab\u00f1",
+"tokens": [
+"_z",
+"https",
+"\u00aa\u03c3\u01c6",
+"org"
+]
+},
+{
+"text": "x0\u01302-\u01c4b\uff11https://\u00ba\u001fy30@\u00aa0z:z+\u01c5Xxx/zb\u0663\uff11\u00dfX\u01c5http://\uff11",
+"tokens": [
+"\u01c6b",
+"\u01c6xxx",
+"zb",
+"\u00dfx\u01c6"
+]
+},
+{
+"text": "_\u00bd\u00f1\u3000\u0301XXXX\u200b:\u0301\u00a0\n :\u00ba\u01c4:\uff13\u00e9\u3000\u30000\u00ba\u216by\u00bd\u0662XXXXc",
+"tokens": [
+"_\u00bd\u00f1",
+"\u00ba\u01c6",
+"\u00ba\u217by\u00bd",
+"xxxxc"
+]
+},
+{
+"text": "\u0301http://\uff12 www.a\u00ba\thttps://z.org\u00a0\u01c40\u0663b\u200b \u00bda\u00ba\u00c9\u001cjos\u00e9\u001cXXXX\u00df",
+"tokens": [
+"\u00bda\u00ba\u00e9",
+"jos\u00e9",
+"xxxx\u00df"
+]
+},
+{
+"text": "\u01c5\u0130\u0663\t\uff13\u0130/\u03c2\t\u001f\u200b-+\ufb01.orgx",
+"tokens": [
+"\u01c6i",
+"orgx"
+]
+},
+{
+"text": "@\u216b\u00c9@\uff11\u00df\u0903XXXX\u03a3XXXXx\u0301\u00a0b3\u2003XXXX\u00bac/X\u03c3\u03a3 \u03c23_\u0661\u00bd\u2003\u0661",
+"tokens": [
+"\u217b\u00e9",
+"xxxx\u03c3xxxxx",
+"xxxx\u00bac",
+"x\u03c3\u03c2"
+]
+},
+{
+"text": "\u00f1\u0085\u03a3xx+\n\u03a3XXXX\u0301jos\u00e9@\u06631\u00c6\u00d8\u00c5http://1\u2003www..\u3000.org\nXXXX\u01c4:\uff121\u0903\u01c4z\u2003@mail.com\u00f1",
+"tokens": [
+"\u03c3xx",
+"\u03c3xxxx",
+"jos\u00e9",
+"\u00e6\u00f8\u00e5",
+"org",
+"xxxx\u01c6",
+"\u01c6z",
+"mail",
+"com\u00f1"
+]
+},
+{
+"text": "x\u03c2\u00c6\u00d8\u00c5\u00e9\u00ba\u00ba\t\ufb01\u200b\u00aa\u200b\u0903+\u00aax\uff12jos\u00e9_xxa@mail.com\u2003xx \u0085\u00aa",
+"tokens": [
+"x\u03c2\u00e6\u00f8\u00e5\u00e9\u00ba\u00ba"
+]
+},
+{
+"text": "\u00bd\u001c\u0661@mail.com\u0130\u001c\u0130\u0903/\u00df.XXXX@mail.com\u00ba\u200b\u00e9",
+"tokens": [
+"mail",
+"com\u00ba"
+]
+},
+{
+"text": "+\u200b0x\u00df2\u0903\u03a3a\u03c2http://XXXXwww.\u00dfhttp://\u00e9z +\u0662\u00bd\u200bX.org\u2003\u00b2\u00a0z\u01c4\u01c530www.\ufeff@b\u00aa\u03c3\u001c\u03c3",
+"tokens": [
+"x\u00df",
+"\u03c3a\u03c2",
+"org",
+"z\u01c6\u01c6"
+]
+},
+{
+"text": "\u00aahttp://\u0085\u03c2c0",
+"tokens": [
+"\u00aahttp",
+"\u03c2c"
+]
+},
+{
+"text": "\u200b\u3000\u0130\u00c6\u00d8\u00c5https://\u01c4@/@\ny1@\u00a0\uff12\u00bdy y\uff13\u00e9X\uff12\n\uff13\u00a0\u01c5",
+"tokens": [
+"\u00e6\u00f8\u00e5",
+"\u00bdy",
+"\u00e9x"
+]
+},
+{
+"text": "\uff11\u0085a@mail.com\t\u00bd\u00bd\u2003",
+"tokens": [
+"\u00bd\u00bd"
+]
+},
+{
+"text": "-2\u00c9\u00a0\u0903awww.www.\u00ba\u216b\u03c2xx\u0662\u00df-\u0663",
+"tokens": []
+},
+{
+"text": "jos\u00e90\u01c5@\u01c4:\u0301\n1\uff12z.\u03c3\u03c3\t\u216b\u00c9:@\u00c6\u00d8\u00c5+2\u2003\u216b\u0663",
+"tokens": [
+"jos\u00e9",
+"\u03c3\u03c3",
+"\u217b\u00e9",
+"\u00e6\u00f8\u00e5"
+]
+},
+{
+"text": "\u0085http://\tzX\u00df\u0662X\u00e9\uff13\u0663\u00bd\u03a3\u03a3\u03c3\nchttps://\u00a03\u00bdz",
+"tokens": [
+"http",
+"zx\u00df",
+"x\u00e9",
+"\u00bd\u03c3\u03c3\u03c3",
+"chttps",
+"\u00bdz"
+]
+},
+{
+"text": "\u00f1c\u0130\u00c9\u001f\u001c\u0903",
+"tokens": [
+"\u00f1ci"
+]
+},
+{
+"text": ":XXXXhttp://\u001fjos\u00e9",
+"tokens": [
+"xxxxhttp",
+"jos\u00e9"
+]
+},
+{
+"text": "\u00e9\uff11\u03c2\u0903\u00dfhttp://\u00b2\t\u2003:XXXX\u001c\u0662a\u216b\n\u0662\u00b2/\ufb01\u00aa\u00aa_\uff12\u0661\u200bb.:\u03c3:@\uff11",
+"tokens": [
+"a\u217b",
+"\ufb01\u00aa\u00aa_"
+]
+},
+{
+"text": "X1\t\u03c2\ufeff:\u00aa-http://X\u0662\u00bd\u0130.\u09030xx@1\u00f1 \u0662\ufeff\ufeff\u00df2\u00bd\u03c3jos\u00e9",
+"tokens": [
+"\u00bd\u03c3jos\u00e9"
+]
+},
+{
+"text": "\u00bd\u00bdhttps://jos\u00e9\u03c32\u00c6\u00d8\u00c5b\u0663\uff12\u03c3\u0903z\u00e9_\u20032\u001c\u00b2::zjos\u00e9@mail.com +\u00a0.org\u00c9\u0085\ufb01\u216b\u00e9_",
+"tokens": [
+"\u00bd\u00bd",
+"org\u00e9",
+"\ufb01\u217b\u00e9_"
+]
+},
+{
+"text": "001y1XXXX.\u0130XXXX\u01c5xxhttp://:\u0661\u00df\u00c9jos\u00e9http://a-\uff13xx _\u03012 https://\u0130\u03a3\u06611\u00bay\u00a0c\n",
+"tokens": [
+"xxxx",
+"xxxx\u01c6xx"
+]
+},
+{
+"text": "\u00aajos\u00e9\u00c6\u00d8\u00c5\uff12\u00e9@\u0301\uff12www.\u01c5XXXX\t",
+"tokens": [
+"\u00aajos\u00e9\u00e6\u00f8\u00e5"
+]
+},
+{
+"text": "3\u0663\u00ba\u0301b\u0130\u03c3\u001c\u00a0c\u00df\u200b\t\u00c92\n\u03a3:\u200b\u00e9._2jos\u00e9:x\uff11\u00aac\u216b\uff12\u00aa\u00df\n\u01c4\u3000\u0661X\u2003 ",
+"tokens": [
+"bi",
+"c\u00df",
+"jos\u00e9",
+"\u00aac\u217b",
+"\u00aa\u00df"
+]
+},
+{
+"text": "xx\u0662XXXX\u00b22\u0301\u001c\u0301-\u3000.org\u00a0https://xxwww.\u00b2\u001chttp://\u001f\u00c92\u00c9xx\u00c6\u00d8\u00c5\u200b:\u200b",
+"tokens": [
+"xx",
+"xxxx\u00b2",
+"org",
+"http",
+"\u00e9xx\u00e6\u00f8\u00e5"
+]
+},
+{
+"text": "\u001f\u001cxxb/XXXXx-\u216b\u0662xx\u001f\u216b\t\u0661/\u0301\u00aa@.org3.orgy_\u00c9www.\u0085_\ufeff@mail.com\n\ufb01x\u2003",
+"tokens": [
+"xxb",
+"xx",
+"org",
+"orgy_\u00e9www",
+"mail",
+"com",
+"\ufb01x"
+]
+},
+{
+"text": "\u200bXXXX_0@\uff12\n",
+"tokens": [
+"xxxx_"
+]
+},
+{
+"text": ".orgyXXXX\u216b\u01c4@mail.com\uff12 @mail.com0\u001c2\u00ba\u0130\u00f1\uff11",
+"tokens": [
+"orgyxxxx\u217b\u01c6",
+"mail",
+"com",
+"mail",
+"com",
+"\u00bai"
+]
+},
+{
+"text": "2\u00c9xxyX\u200b\u00aa\u00e9\u00c9.org02\u00c6\u00d8\u00c5\u00a0a-_\u216b@b/\u03a3y\u0085xx\u0085http://",
+"tokens": [
+"\u00e9xxyx",
+"\u00aa\u00e9\u00e9",
+"org",
+"\u00e6\u00f8\u00e5",
+"_\u217b",
+"\u03c3y",
+"http"
+]
+},
+{
+"text": "\n\u00df \u00b23\u00f1c@b\u00a0xx/@/\u3000\u00dfjos\u00e9\u0903\ufb01\u0903\u2003.org\u03c2\u03c3-www.jos\u00e9\u00b2xxx\u03c3/https://www.",
+"tokens": [
+"\u00f1c",
+"\u00dfjos\u00e9",
+"org\u03c2\u03c3"
+]
+},
+{
+"text": "xx\u2003b\u03a3\u0663.org\u00b21\u03c30\u0663_\u03c3\u00c6\u00d8\u00c5.org\ufb01x\uff11X@\u216bhttp:///",
+"tokens": [
+"b\u03c2",
+"org\u00b2",
+"_\u03c3\u00e6\u00f8\u00e5",
+"org\ufb01x"
+]
+},
+{
+"text": "@mail.com\u001c\u00bd.org\u00e9:\u00b2\u01c4\u00c6\u00d8\u00c5\u0903\u0085\u001cz\u0130\u00f1@mail.com@\u00c9",
+"tokens": [
+"mail",
+"com",
+"org\u00e9",
+"\u00b2\u01c6\u00e6\u00f8\u00e5",
+"zi"
+]
+},
+{
+"text": "+\u03a3\u216b_\ufeff\uff12-\u00aa+ \u00ba\uff12\u200b",
+"tokens": [
+"\u03c3\u217b_"
+]
+},
+{
+"text": "3\u200b\u00f1\ufb01@xxjos\u00e9\u03a3",
+"tokens": [
+"\u00f1\ufb01",
+"xxjos\u00e9\u03c2"
+]
+},
+{
+"text": "+\u00e9\u0663\uff12z\u00a0\ufb01y\u0085XXXX\u200by\u200bXXXXc",
+"tokens": [
+"\ufb01y",
+"xxxxc"
+]
+},
+{
+"text": "\u0661",
+"tokens": []
+},
+{
+"text": "-0.\u001f\u00ba2z\u0130-\u0301\u03c3_\u03a3+\u216b1b\u03a3\u00aaxx\u00dfxxc\u0662\u00a0XXXX\u03013\tajos\u00e9xx\u3000x\u03a3y1\u0903",
+"tokens": [
+"zi",
+"\u03c3_\u03c3",
+"b\u03c3\u00aaxx\u00dfxxc",
+"ajos\u00e9xx",
+"x\u03c3y"
+]
+},
+{
+"text": "/\uff12\u2003\u00aac\u200b-\ufeffhttp://www.\u0663\uff13\ufb01\u200b\u01c5\u00c6\u00d8\u00c50\u03a3\u0661\u0903\u0903\u0130\u00c9\u0661",
+"tokens": [
+"\u00aac"
+]
+},
+{
+"text": "_\uff12\u00851\u0903.\u00aa\u00bd\u00aa\u216b_.\u30000\u00f1www.3\u0661\u3000.c\u03c3\u0661\ufb01\u00bdx2\u0085",
+"tokens": [
+"\u00aa\u00bd\u00aa\u217b_",
+"c\u03c3",
+"\ufb01\u00bdx"
+]
+},
+{
+"text": "/\u00df\u0661b\u0661\u3000\u00ba\u001f\ufeff\u0085\u216b.",
+"tokens": []
+},
+{
+"text": "y\u00c9",
+"tokens": [
+"y\u00e9"
+]
+},
+{
+"text": "2\u066303\u00aa\u216b_\u0662\u00dfx@\u001f",
+"tokens": [
+"\u00aa\u217b_",
+"\u00dfx"
+]
+},
+{
+"text": "\u00b2/http://",
+"tokens": [
+"http"
+]
+},
+{
+"text": "\u01c5\u200b\u0903.\u03013\u3000z\uff11http://\ufeff\u0130\t._\u0130\u3000\u00b2\uff12https://\u0661\u00aa\u00a0x/\u001c\u00a0 \u00b2\u03c2\u00bd\ufb01\u01c4c\u00e9\u3000\u0301\u0301\u0661\u00e9",
+"tokens": [
+"_i",
+"\u00b2\u03c2\u00bd\ufb01\u01c6c\u00e9"
+]
+},
+{
+"text": "\u01c5\u00a0\u200b\u01c5ca_\u001c.org\u200b",
+"tokens": [
+"\u01c6ca_",
+"org"
+]
+},
+{
+"text": "z\n1@\u2003\u001fjos\u00e9y\ufb01c",
+"tokens": [
+"jos\u00e9y\ufb01c"
+]
+},
+{
+"text": "\u00f1-.\u00c91www._\u001c\u00a0zjos\u00e9\u00f1 @:\u00c6\u00d8\u00c5\ufb01jos\u00e9\u0662\u03c2c\u0130\n3\uff11x\u01c5:2\u00b2XXXX@mail.com.org3jos\u00e9.org\u03a3\u00a0@mail.com\n",
+"tokens": [
+"zjos\u00e9\u00f1",
+"\u00e6\u00f8\u00e5\ufb01jos\u00e9",
+"\u03c2ci",
+"x\u01c6",
+"org",
+"jos\u00e9",
+"org\u03c2",
+"mail",
+"com"
+]
+},
+{
+"text": "\t\t\u00aax\u03c2\u001c _\u03a3\u00aa1\u00ba\u0130\u2003",
+"tokens": [
+"\u00aax\u03c2",
+"_\u03c3\u00aa",
+"\u00bai"
+]
+},
+{
+"text": "\n\u03c2\u0661\u00a0\u0301@\u2003\u0085\u3000\u0663\uff13\u03a3@mail.com\u3000",
+"tokens": []
+},
+{
+"text": "0\t\u001cyx\u00b2+ \u00c6\u00d8\u00c5+\u0662b\u200b\u03a3",
+"tokens": [
+"yx\u00b2",
+"\u00e6\u00f8\u00e5"
+]
+},
+{
+"text": "\ufeff\n2jos\u00e9\uff11\u00bd\u03c2+X x\u00df\u216bjos\u00e9\u0903 \u00e9",
+"tokens": [
+"jos\u00e9",
+"\u00bd\u03c2",
+"x\u00df\u217bjos\u00e9"
+]
+},
+{
+"text": "\u216bhttps://XXXX\u00c9b/https://\t\u0085zwww..org\t/.\u0903",
+"tokens": []
+},
+{
+"text": "\uff12x@\n\u0661_\u3000c\u03c3\u00df\ufeff\u0661\u00e9c\u03c2@\u001c\u001f\u20030\u00b2\u00e9\u200b\u00bd1./\u216b\u0085\uff12\t\u00df.org\u03c2",
+"tokens": [
+"c\u03c3\u00df",
+"\u00e9c\u03c2",
+"\u00b2\u00e9",
+"org\u03c2"
+]
+},
+{
+"text": "0\u00bd\u0085\n\u00e9\t\u200b@mail.com \u00f1X-  \u0662\u03c2\u00e9c",
+"tokens": [
+"mail",
+"com",
+"\u00f1x",
+"\u03c2\u00e9c"
+]
+},
+{
+"text": "\u01c5\u0663",
+"tokens": []
+},
+{
+"text": "2a\u00ba\u0301\ufb01\u01c5@\uff12\uff12yXXXXwww.\u03c21\u00b2 \uff12\u00c9\u01c4\u0903@mail.com _\u00aa\u0663.z\u00ba\u001f\u00c9\n",
+"tokens": [
+"a\u00ba",
+"\ufb01\u01c6",
+"yxxxx",
+"\u00e9\u01c6",
+"mail",
+"com",
+"_\u00aa",
+"z\u00ba"
+]
+},
+{
+"text": "x\u3000\tjos\u00e9:-\u3000\u00bd+\u00f1\u0130jos\u00e9\n\u03c3\u2003\u0903\u0130 \uff12\u00bd_\u200bz\u01c5:XXXX\u001f\u00ba\u00df\u20033.",
+"tokens": [
+"jos\u00e9",
+"\u00f1i",
+"jos\u00e9",
+"\u00bd_",
+"z\u01c6",
+"\u00ba\u00df"
+]
+},
+{
+"text": "@\u00b2XXXXbxx\n\u00c9 XXXXyXXXX\n+x\t\u3000www.3@\u2003\u216b/.org.ybc /xx 2@.http://\uff12",
+"tokens": [
+"\u00b2xxxxbxx",
+"xxxxyxxxx",
+"org",
+"ybc"
+]
+},
+{
+"text": "\uff11\u2003\t\u0662:\u01c4xx b2\u00bd\u00c6\u00d8\u00c5",
+"tokens": [
+"\u01c6xx",
+"\u00bd\u00e6\u00f8\u00e5"
+]
+},
+{
+"text": "\u0903y\u0663x\u06620\u001c\u0662\u001cy+yhttps://\u00a0",
+"tokens": [
+"yhttps"
+]
+},
+{
+"text": "\t\u01c4XXXX\tc\u00ba\u00e9\uff13\ufeff+@\u3000 \u2003\ufb01b\u00df\u0661\u03c3+\u00f1.\uff13\u00f1_\u200bajos\u00e90",
+"tokens": [
+"\u01c6xxxx",
+"c\u00ba\u00e9",
+"\ufb01b\u00df",
+"\u00f1_",
+"ajos\u00e9"
+]
+},
+{
+"text": "a_1\u3000www.\uff11\u03011z\u0662http://1.orghttps://\u00b2\ufb01\u00aa:. X.orgb/\u00ba\u00bd",
+"tokens": [
+"a_",
+"orgb",
+"\u00ba\u00bd"
+]
+},
+{
+"text": "\u00b2\n\uff13\u0130\u01c4\u03c3http://\u0130\u0130:\u0662\u00b2\u3000\u00ba",
+"tokens": [
+"\u01c6\u03c3"
+]
+},
+{
+"text": "- \u001c- \u01c5\uff120\u3000_\uff11_ /\u00bd\u03a3XXXX\ufeff\u01c5\u00e9.orgyyhttp://X.org\u00bd@\u00c9www.\u0085\ufeff\u0903\uff13\u2003c\u0130",
+"tokens": [
+"\u00bd\u03c3xxxx",
+"\u01c6\u00e9",
+"orgyy",
+"ci"
+]
+},
+{
+"text": "@mail.com\u001c@mail.com\u2003x .\n\ufeff\u01c5\u00aa\u00b2\n.\u00bd\u0663. \u00bd\uff13/\u03a3:www.\u0301\u03c2https://2https://\u00e92\ufb01\u001c\uff11\u00bd\u00e9\u0662\u01c5https://+",
+"tokens": [
+"mail",
+"com",
+"mail",
+"com",
+"\u01c6\u00aa\u00b2",
+"\u00bd\u00e9"
+]
+},
+{
+"text": "\u00e9\u03c3\t\u0662\uff12-\u00f1\uff11\u03a3\ufb01a",
+"tokens": [
+"\u00e9\u03c3",
+"\u03c3\ufb01a"
+]
+},
+{
+"text": "3\u00b2\u00c6\u00d8\u00c5\u00aa\ufb01jos\u00e9\u00e9+\u00b2+\u001c.\u0663\uff12\n\tjos\u00e9\uff13\u00e9x\u0130\u00bd\u00c9@mail.comc\u03c3- \u216b0\u00ba",
+"tokens": [
+"\u00b2\u00e6\u00f8\u00e5\u00aa\ufb01jos\u00e9\u00e9",
+"jos\u00e9",
+"\u00e9xi",
+"\u00bd\u00e9",
+"mail",
+"comc\u03c3"
+]
+},
+{
+"text": "\n:xxbhttps://0www.\u2003",
+"tokens": [
+"xxb"
+]
+},
+{
+"text": " y@\u0085\u00ba@mail.comhttps://\uff11-\u00f1\n",
+"tokens": []
+},
+{
+"text": "\u001c\u0301\u00df\ufb012\t\uff13\u00b2\u03c20-\u00ba@mail.com\u00df\u0085\u03a3https://X1jos\u00e9xx..org\u3000\u001f\u00c9\u00df/.orgb+22\u00df+\u0663\n+/\u00f1",
+"tokens": [
+"\u00df\ufb01",
+"\u00b2\u03c2",
+"mail",
+"com\u00df",
+"\u00e9\u00df",
+"orgb"
+]
+},
+{
+"text": "\u2003\u03c3 1.1",
+"tokens": []
+},
+{
+"text": "\u00dfyaxx",
+"tokens": [
+"\u00dfyaxx"
+]
+},
+{
+"text": "\uff12za\u03a3:\u2003\u00e9\u00aa\u03c3@mail.com\u001c\u2003c\u001c \u00ba1\n1x",
+"tokens": [
+"za\u03c2"
+]
+},
+{
+"text": "1\u0662\uff12http://\u0662.+\u03c3\u00c6\u00d8\u00c5-@mail.com_\u00ba\u0085",
+"tokens": []
+},
+{
+"text": "https://\u00c6\u00d8\u00c5\u216bx\u03a3www.b\u00c6\u00d8\u00c5\u01300\u00c9\uff13y+ b\u03011@y\ufeff\u00a0a.org\u03c2y\u01c4 a\u0903\u200b.\u00ba_\u00aajos\u00e9\u01c5",
+"tokens": [
+"org\u03c2y\u01c6",
+"\u00ba_\u00aajos\u00e9\u01c6"
+]
+},
+{
+"text": "\n@\u00ba0http://\uff12\u0903\u00ba\u0903Xjos\u00e9\u00c6\u00d8\u00c5\u2003\nhttps://\u00bd\u001c.xxXXXX\u0662ba2\u00df\u00f1/\t\u216b \ufeff\uff12",
+"tokens": [
+"xxxxxx",
+"ba",
+"\u00df\u00f1"
+]
+},
+{
+"text": "\u00ba \u0663\u0663\u0085 @+yxx\uff11/\u0661X.:\u03c2\u01c5",
+"tokens": [
+"yxx",
+"\u03c2\u01c6"
+]
+},
+{
+"text": "\u03c2x\u01c5\u00e90@\uff13\u03c2\u03a3 X\u00df",
+"tokens": [
+"\u03c2x\u01c6\u00e9",
+"\u03c2\u03c2",
+"x\u00df"
+]
+},
+{
+"text": "  \u03a3\u001fba\n\ufeffx\n",
+"tokens": [
+"ba"
+]
+},
+{
+"text": "/\u00c6\u00d8\u00c50https://\u00c6\u00d8\u00c5\u0301\u03c2",
+"tokens": [
+"\u00e6\u00f8\u00e5"
+]
+},
+{
+"text": ".org\u03a3",
+"tokens": [
+"org\u03c2"
+]
+},
+{
+"text": "y\u03013X3/\u001f\u2003\u01c4\u00c6\u00d8\u00c5\u00f1\u3000\u001c\u0903\u00bd.org\u03a3http://+y\uff13",
+"tokens": [
+"\u01c6\u00e6\u00f8\u00e5\u00f1",
+"org\u03c3"
+]
+},
+{
+"text": "\u00c6\u00d8\u00c5XXXX/.org\u03a3\u0903 \u200ba\u00df\u216b\u0663\uff12\tXXXX\uff11x\u03c2\u0662\u0662 .org\u0085www.\u00bd",
+"tokens": [
+"\u00e6\u00f8\u00e5xxxx",
+"org\u03c2",
+"a\u00df\u217b",
+"xxxx",
+"x\u03c2",
+"org"
+]
+},
+{
+"text": "\ufeff\ufb012jos\u00e9\u00c9\u00c9https://\u01c5\u00b2\u01c5\u00a0\u001f\uff12\u00a0\u001chttps://\t\ufeff\u00f1\t\u066102c\ufeffXXXXc\u200b",
+"tokens": [
+"jos\u00e9\u00e9\u00e9",
+"https",
+"xxxxc"
+]
+},
+{
+"text": "\u0085-3c\u0661xjos\u00e9/\u00df0\u00a0:.\u01c5\u0662/\u03c3\u01c5\u20031\nx@mail.com\u01c4\u00e9\u0301xx\u3000\u00c9",
+"tokens": [
+"xjos\u00e9",
+"\u03c3\u01c6",
+"mail",
+"com\u01c6\u00e9"
+]
+},
+{
+"text": "\u03a3https://jos\u00e9\uff11\u00aa\u00c6\u00d8\u00c5\u00dfhttps://\u00c9\u00baX\ufeff..y",
+"tokens": []
+},
+{
+"text": "@mail.comc\u00bd:.\u200b\u00ba \u00a0\u03c20a",
+"tokens": [
+"mail",
+"comc\u00bd"
+]
+},
+{
+"text": "\u03c3\u3000+\u01c4\uff11_yX1\u0085\u00aa\u0301\u3000.org_y\u00ba\u3000www.x\u0903@mail.com1\ufb01xxy\u00aa\u00c6\u00d8\u00c5",
+"tokens": [
+"_yx",
+"org_y\u00ba"
+]
+},
+{
+"text": "\u00ba \u03a3X:cjos\u00e9 \u01c4@mail.com",
+"tokens": [
+"\u03c3x",
+"cjos\u00e9"
+]
+},
+{
+"text": "https://-\u00c9\u001c\u03a3\u0662\tbwww.\uff13\u0662\u00a0xx\u3000y",
+"tokens": []
+},
+{
+"text": "\uff11\u03c20\u0663/.org",
+"tokens": [
+"org"
+]
+},
+{
+"text": "1\uff12\u001f\tahttp://:\u00b2/www.\u0663\u00c6\u00d8\u00c5+",
+"tokens": []
+},
+{
+"text": "\u03c2\u00b2\u03c2\u03a3\u0903\u00e9\u0130\u00b23\u00a0c\u00e9+\u00c9.\u00c6\u00d8\u00c5 \u0662\u0662 @\u03c3ay\u00b2\u03c2\u01c5\u00bd @mail.com@\u0903\u001c\u03c3\u00dfy\u0663+\u001f",
+"tokens": [
+"\u03c2\u00b2\u03c2\u03c2",
+"\u00e9i",
+"c\u00e9",
+"\u00e6\u00f8\u00e5",
+"\u03c3ay\u00b2\u03c2\u01c6\u00bd",
+"mail",
+"com",
+"\u03c3\u00dfy"
+]
+},
+{
+"text": "http://\u0662\u001c+\u00a0\u00e9\ufeff\u00c9\u00c6\u00d8\u00c5X \ufeff\u00bd\u001c_\u30003\u00c9-\u00c9@mail.com.org-\u00c6\u00d8\u00c5",
+"tokens": [
+"\u00e9\u00e6\u00f8\u00e5x",
+"\u00e6\u00f8\u00e5"
+]
+},
+{
+"text": "\uff13\uff11\u00a0\u00f1jos\u00e9\u2003",
+"tokens": [
+"\u00f1jos\u00e9"
+]
+},
+{
+"text": "\u03c3\u01c5\u001c\u0661\u00f1\u0085\u0663y \u001c:-3\u0085\uff12\u01c4+-\uff12\u00b2a\uff13\u0662_a",
+"tokens": [
+"\u03c3\u01c6",
+"\u00b2a",
+"_a"
+]
+},
+{
+"text": " \u00e93xx@mail.com.\t\u001c+:Xhttp://.orgwww.\u09033X0\uff12X\u00a0xx\u03c2z\u00aa b",
+"tokens": [
+"xx\u03c2z\u00aa"
+]
+},
+{
+"text": "b\u216b3\uff12\u00b2 xxhttp://\u00c6\u00d8\u00c5@mail.comb\uff12\u0663\u00df\u2003y \u0130\u00a0\ufeff/\u2003\uff12\uff11",
+"tokens": [
+"b\u217b"
+]
+},
+{
+"text": "x\ufb01\u00f1\ufb01b\u00aa\n\u001fhttps://\u00f1\uff110\u00b2\u00c9xy\u00a0\uff11\n\u00aa\uff11jos\u00e9\u03c2\u200b3\u03c2\u3000 https://\u00df\ufeff\nX\u01c5\u00aaza\u0130\u01c4",
+"tokens": [
+"x\ufb01\u00f1\ufb01b\u00aa",
+"jos\u00e9\u03c2",
+"x\u01c6\u00aazai"
+]
+},
+{
+"text": "\u00aa\u01c5xx.\uff12\u00ba\ufb01\u216b\u2003\u0903.org\u00c9\u001f\u00a0\u00dfb @mail.com \u00c6\u00d8\u00c5https://xx.orgbX \u001c010\ufb01\u00c9\u0903\u00aaX@\ufeff2\u00c9y",
+"tokens": [
+"\u00aa\u01c6xx",
+"\u00ba\ufb01\u217b",
+"org\u00e9",
+"\u00dfb",
+"mail",
+"com",
+"\u00e6\u00f8\u00e5",
+"\ufb01\u00e9",
+"\u00aax",
+"\u00e9y"
+]
+},
+{
+"text": "_\u00e9\uff12z\ufeff\ufeff@- \u0903__3\u001c\u00a0x\u03c23\u0085\u01301X\u00a0\u00e9www.xxX\u00bawww.\ufeff\u00df\u00df\ufb012\u200b\u03a3\u001c",
+"tokens": [
+"_\u00e9",
+"__",
+"x\u03c2"
+]
+},
+{
+"text": "\u0662\u01c4@mail.com\u00bd\u01c4\u00c9\u001chttp://a\u00f1\u00df\u00bahttp://\u00c9\u01c5\u01c5\u00bd\t\u0130-\u200b\u0662b\n\u00c9\u3000@XXXX\u01c40\uff11\u0301www.\u0903c\t\u001c@z\u03c2",
+"tokens": [
+"mail",
+"com\u00bd\u01c6\u00e9",
+"xxxx\u01c6",
+"z\u03c2"
+]
+},
+{
+"text": "0\u00c9\uff12XXXX\u001c:xx\u3000\u03c2\uff11.org1\u00c6\u00d8\u00c5\u00e92\ufb01\ufeff",
+"tokens": [
+"xxxx",
+"org",
+"\u00e6\u00f8\u00e5\u00e9"
+]
+},
+{
+"text": "\n\u0663@+\u01c5\u0661.",
+"tokens": []
+},
+{
+"text": " z\u001f\u00aa\u2003\t \uff11\u001f:\u0085\u00c9x@https://",
+"tokens": [
+"\u00e9x",
+"https"
+]
+},
+{
+"text": "x\u0130\u200b\t1/\nhttp://\u00f1\uff13X\u00bd c/ \u2003\u00c6\u00d8\u00c5\u00f1\u200b\u01c5\u200b\u3000\u216ba \u001c3\u01c4Xa\u00b23 ",
+"tokens": [
+"xi",
+"\u00e6\u00f8\u00e5\u00f1",
+"\u217ba",
+"\u01c6xa\u00b2"
+]
+},
+{
+"text": " \u01c4\u0661\u00b2 https://@\u03c2\u0661\u03013x/\u03a3\u3000\u00c9",
+"tokens": []
+},
+{
+"text": "\u0301\u0301 xwww.z\u03c2.3+\u00ba\u00aa\u00c6\u00d8\u00c5\u001f\uff11@mail.com \nz-2\uff13Xz\n\ufb01\u00f1https://.:c/\u00dfhttp://",
+"tokens": [
+"xz",
+"\ufb01\u00f1"
+]
+},
+{
+"text": "\u00aa-\uff11-x\u0301\u3000x\n\u0662",
+"tokens": []
+},
+{
+"text": "1\u00e9jos\u00e9:\u0663\u00bd",
+"tokens": [
+"\u00e9jos\u00e9"
+]
+},
+{
+"text": "\u0662jos\u00e9",
+"tokens": [
+"jos\u00e9"
+]
+},
+{
+"text": "30ahttp://\u01c5\u2003\u001c:\uff13\u0663\ufb01XXXXXXXXhttp://",
+"tokens": [
+"\ufb01xxxxxxxxhttp"
+]
+},
+{
+"text": "\u03a3\u00aaz\u0085\uff13",
+"tokens": [
+"\u03c3\u00aaz"
+]
+},
+{
+"text": "\t\u0301\u0085\uff13\u001f\u00ba\u00c9\u0085/",
+"tokens": [
+"\u00ba\u00e9"
+]
+},
+{
+"text": "https://\u00c9\u01c4https:// ",
+"tokens": []
+},
+{
+"text": "\u00bd\u00c9\u00b2\u00c9\n@\u00b2\u01c4\uff111\u00c9jos\u00e9@mail.com\u03c2X\u001c/0\u00e9https://\u00c6\u00d8\u00c5\u00c9\u00df@mail.com+\u2003\u001ccxx\u001fjos\u00e9\t\u03c3\uff13\u00b2jos\u00e9",
+"tokens": [
+"\u00bd\u00e9\u00b2\u00e9",
+"\u00b2\u01c6",
+"\u00e9jos\u00e9",
+"mail",
+"com\u03c2x",
+"cxx",
+"jos\u00e9",
+"\u00b2jos\u00e9"
+]
+},
+{
+"text": "\u3000\u001f\u00b2\u00ba\t\ufeff\u0903\u2003X1\u01c5www.\u0130\u09033/\u03c3a http://\u0130\uff11 \t3\u00ba\u200b\uff13\t\u008523",
+"tokens": [
+"\u00b2\u00ba"
+]
+},
+{
+"text": " \u09033\u00df\u2003\u00bd\ufb01\n/z\u00b2\u3000\u00f1\u0663. \u216b\u001c2c.XXXXy\u00bahttp://.\t_\u00bd\u03c2",
+"tokens": [
+"\u00bd\ufb01",
+"z\u00b2",
+"xxxxy\u00ba",
+"_\u00bd\u03c2"
+]
+},
+{
+"text": "XXXX\u0662y1\u03a3\ufb01\u001cXXXX\u200b\u00a0\t\u3000\u00c9\u00f1\u03a3\u0301\u0662X\uff13@\ufeffwww.\u00dfc\u00b2 2\u0130",
+"tokens": [
+"xxxx",
+"\u03c3\ufb01",
+"\u00e9\u00f1\u03c2"
+]
+},
+{
+"text": "\u3000:\u3000\u00df\u0085\u00c6\u00d8\u00c5\ufb01\u0301 \u00ba@X_\u00aa\u00df\u03c2\u03c3@mail.com0\u01c5\u0662 \u00c9\u0130\u0301\u03c33\u0130xxjos\u00e9 \u00b2/ X\u00c6\u00d8\u00c5",
+"tokens": [
+"\u00e6\u00f8\u00e5\ufb01",
+"x_\u00aa\u00df\u03c2\u03c3",
+"mail",
+"com",
+"\u00e9i",
+"xxjos\u00e9",
+"x\u00e6\u00f8\u00e5"
+]
+},
+{
+"text": "\u0661www.https://\u216b\ufb01.\u00c9_ b\u03a30.org.\uff12--.1",
+"tokens": [
+"b\u03c2",
+"org"
+]
+},
+{
+"text": ".\u3000y+b-\u00aa+\u00c6\u00d8\u00c5",
+"tokens": [
+"\u00e6\u00f8\u00e5"
+]
+},
+{
+"text": "\u00df@mail.com\t\u0130http://@mail.com0www.\u00e9\u0662z0\u00ba\u216b\u01300\u0301\uff12\u00b2XXXX3\u0903\u0663.@x\u001fjos\u00e9\u0903 \uff11\u00aa0",
+"tokens": [
+"jos\u00e9"
+]
+},
+{
+"text": "\u2003\u0085\uff13  \u216b\u03c2\u00c6\u00d8\u00c5\u0663\ufeff+2\u216b .org",
+"tokens": [
+"\u217b\u03c2\u00e6\u00f8\u00e5",
+"org"
+]
+},
+{
+"text": "y\u00c6\u00d8\u00c51\u00c92\u00c6\u00d8\u00c5jos\u00e9\uff12\u01c5y@xxaXjos\u00e9",
+"tokens": [
+"y\u00e6\u00f8\u00e5",
+"\u00e6\u00f8\u00e5jos\u00e9",
+"\u01c6y",
+"xxaxjos\u00e9"
+]
+},
+{
+"text": "\u01c4\u00c9\u03c3 @ @mail.com\u00dfx\u00c6\u00d8\u00c5\uff12\uff12y\u00dfb\u001c2\u00df\ufb01xx\uff13\ufb01www.\ufb01\u00aaXXXX\u200b0y\u001f\u200b\uff13\u03a3z\u200b\u00b2 ",
+"tokens": [
+"\u01c6\u00e9\u03c3",
+"mail",
+"com\u00dfx\u00e6\u00f8\u00e5",
+"y\u00dfb",
+"\u00df\ufb01xx",
+"\u03c3z"
+]
+},
+{
+"text": "\u3000jos\u00e9\u03c3.org\u00bdX\u001c\u00e9\u3000\u03c3z\u00b2\u3000b1\u00c6\u00d8\u00c5\ufb01xx1z\u00e9xx@.:\u00f1\u00b2+\u00c6\u00d8\u00c5\u00df\ufb010\u00c6\u00d8\u00c5@mail.comjos\u00e9\u00dfwww.\u001fjos\u00e9\u00aa",
+"tokens": [
+"jos\u00e9\u03c3",
+"org\u00bdx",
+"\u03c3z\u00b2",
+"\u00e6\u00f8\u00e5\ufb01xx",
+"z\u00e9xx",
+"\u00f1\u00b2",
+"\u00e6\u00f8\u00e5\u00df\ufb01",
+"\u00e6\u00f8\u00e5",
+"mail",
+"comjos\u00e9\u00dfwww",
+"jos\u00e9\u00aa"
+]
+},
+{
+"text": "\u0661\u3000",
+"tokens": []
+},
+{
+"text": "\uff132\u0662xx\u0662/jos\u00e9\u0130z\u0903\u200b\u0130\u01c4XXXXcX\u00c9@@mail.com@\u01c4b\u001cc\u00dfhttps://\u03a3\u00b2\u0661\u200bwww.3\u0903\u0301\uff12\u00baza",
+"tokens": [
+"xx",
+"jos\u00e9i",
+"\u01c6xxxxcx\u00e9",
+"mail",
+"com",
+"\u01c6b",
+"c\u00df"
+]
+},
+{
+"text": "y\u01c4\u00aa\u03c2\ufb01\nhttps://\u00f1\u001c :\u00f1 \naxx\u0903_.x3 \u200b\u216b",
+"tokens": [
+"y\u01c6\u00aa\u03c2\ufb01",
+"axx"
+]
+},
+{
+"text": "\u200b\uff13 \u00a0\uff11_jos\u00e9.org\u001c\u03a3\u03c3\u00df\u03c2.\u0085\u2003\u00f1\u00aaXXXX:\u03a3_",
+"tokens": [
+"_jos\u00e9",
+"org",
+"\u03c3\u03c3\u00df\u03c2",
+"\u00f1\u00aaxxxx",
+"\u03c2_"
+]
+},
+{
+"text": ".\u0661\u200b2.2.orgb\u03a3@\u00f1y@\ufeff:\u01c5\u216b\u03c2\uff13c\u00aa_0zz\uff13\u0301\ufeff_\u0085\u03c2c\u001c1\u00e9 \uff12 yXXXX",
+"tokens": [
+"orgb\u03c2",
+"\u00f1y",
+"\u01c6\u217b\u03c2",
+"c\u00aa_",
+"zz",
+"\u03c2c",
+"yxxxx"
+]
+},
+{
+"text": "https://\t\u00e9\u001c\u00aa",
+"tokens": [
+"https"
+]
+},
+{
+"text": ":\u00aa\u03c2\tXXXX-13\u00c6\u00d8\u00c5\u01c5y\u2003\ufb01http://XXXX",
+"tokens": [
+"\u00aa\u03c2",
+"\u00e6\u00f8\u00e5\u01c6y"
+]
+},
+{
+"text": "x",
+"tokens": []
+},
+{
+"text": "c\t\u01c4y\u001fXXXX\u0130\u00dfy\u03c2\u0130.org\u3000\u01c4\u00f1jos\u00e9/:\u00e9jos\u00e9\u00e9\u00df\u00ba\u00bd/\u00c6\u00d8\u00c5c\u03c3_\u00e9\u00b2\uff13",
+"tokens": [
+"\u01c6y",
+"xxxxi",
+"\u00dfy\u03c2i",
+"org",
+"\u01c6\u00f1jos\u00e9",
+"\u00e9jos\u00e9\u00e9\u00df\u00ba\u00bd",
+"\u00e6\u00f8\u00e5c\u03c3_\u00e9\u00b2"
+]
+},
+{
+"text": ".orgwww.\u216b.org\u00c6\u00d8\u00c5\uff12\u00a0  \u216b\u00c9jos\u00e9+\u00df\u00c6\u00d8\u00c5@mail.com",
+"tokens": [
+"org"
+]
+},
+{
+"text": "\ufb01\u03a3\u216b \uff13",
+"tokens": [
+"\ufb01\u03c3\u217b"
+]
+},
+{
+"text": "\u00c9@/\u03a3",
+"tokens": []
+},
+{
+"text": "\u00c9+\u200b\u200b0http://2\u0085\u0301\u00ba\u200b.\u00c6\u00d8\u00c5zz\uff11\u00f1byXXXX@\ufb01\u0301jos\u00e9jos\u00e9\uff13\ufeff\u03a3\u0130\u01c4:\u06632X-\u2003\u00aaxx",
+"tokens": [
+"\u00e6\u00f8\u00e5zz",
+"\u00f1byxxxx",
+"jos\u00e9jos\u00e9",
+"\u03c3i",
+"\u00aaxx"
+]
+},
+{
+"text": "\u00a0 \u0661www.\u3000\u00a0c\u03c3\u00df\u00c6\u00d8\u00c5\u2003\ufb01\uff13b\u0085\u03013\n0x-\u0130c\u03a3\n\u01c5http://\u03c2\u01c4bb\u00f1\u001f\u00ba\u01c4\u3000\u0662\uff11y",
+"tokens": [
+"www",
+"c\u03c3\u00df\u00e6\u00f8\u00e5",
+"c\u03c2",
+"\u00ba\u01c6"
+]
+},
+{
+"text": "b\u03a3:a\u0130@\ufb01c:.www.\u06621 \u00b2\u2003.\u0662\u01c5/\u0130 \u00df.org33\u0662\u001c\u001f0",
+"tokens": [
+"b\u03c3",
+"ai",
+"\ufb01c",
+"org"
+]
+},
+{
+"text": "\u00a0.:\u00c6\u00d8\u00c5XXXX\u3000\u00f1\uff13jos\u00e9\u0662www.xx.org\uff12\u0130\u00a0\ufeff1XXXX-\u0301\u0130jos\u00e9\u216b/_13\n\u0130\u00b2\u00c6\u00d8\u00c5:-\u0663X\u0663\uff13",
+"tokens": [
+"\u00e6\u00f8\u00e5xxxx",
+"jos\u00e9",
+"xxxx",
+"jos\u00e9\u217b",
+"\u00b2\u00e6\u00f8\u00e5"
+]
+},
+{
+"text": " ",
+"tokens": []
+},
+{
+"text": "1\u00c9\u3000\u01c5jos\u00e9\u00ba\ufeff\uff11\t\uff13a\uff12\u3000\n+\u30002www.\u06632\u00a0xz/\u3000\u0663\u2003x\uff11\u00df\ufb01",
+"tokens": [
+"\u01c6jos\u00e9\u00ba",
+"xz",
+"\u00df\ufb01"
+]
+},
+{
+"text": "+0",
+"tokens": []
+},
+{
+"text": "xz+\u00bax_3https://\n\u00bac.\u03c3xx\u0663\ufeffX\u001f 1x\u00c6\u00d8\u00c5y\u3000www.\u2003\u00df-/",
+"tokens": [
+"xz",
+"\u00bax_",
+"https",
+"\u00bac",
+"\u03c3xx",
+"x\u00e6\u00f8\u00e5y",
+"www"
+]
+},
+{
+"text": "\ufeff:jos\u00e9\u03c3\uff11\u03c2\u00b2https://\u0085\u00ba@\ufb01\uff12XXXX\u00e9\uff13_\u00ba\u216b\u00bd+\u00ba@\u00ba.org\u03a3\u00c9http://\u2003@\u00bd_c",
+"tokens": [
+"jos\u00e9\u03c3",
+"\u03c2\u00b2https",
+"xxxx\u00e9",
+"_\u00ba\u217b\u00bd",
+"org\u03c3\u00e9http",
+"\u00bd_c"
+]
+},
+{
+"text": "\u01c4\ufeff",
+"tokens": []
+},
+{
+"text": "\u2003\u00aa\uff11\u0662\uff13XXXX\njos\u00e9\u00c6\u00d8\u00c5\uff11@mail.comy\ufb01\uff12\u0130\u00c9.\ufb01-@mail.com\t@",
+"tokens": [
+"xxxx",
+"jos\u00e9\u00e6\u00f8\u00e5",
+"mail",
+"comy\ufb01"
+]
+},
+{
+"text": "\u03a3\u0662\u00b2\u0903\u0301.\u00bd\u0662\uff11\u00e9\u01c5\u216b\uff12x\u001f@mail.com\u001c",
+"tokens": [
+"\u00e9\u01c6\u217b",
+"mail",
+"com"
+]
+},
+{
+"text": "\u00aa\u0301@mail.coma2.\u00c6\u00d8\u00c5\u3000\u0663jos\u00e9\u3000\u00f1\t\u00bd cb.org\u0130\u3000\u00aa\ufb01\u00f1\u00f1\uff11\u0662",
+"tokens": [
+"mail",
+"coma",
+"\u00e6\u00f8\u00e5",
+"jos\u00e9",
+"cb",
+"orgi",
+"\u00aa\ufb01\u00f1\u00f1"
+]
+},
+{
+"text": "\u00b2\u00df\u200b\u001f/\u00a0+\u00b2",
+"tokens": [
+"\u00b2\u00df"
+]
+},
+{
+"text": "b\uff11+\uff13\u0903\u00c6\u00d8\u00c5X::jos\u00e9xXXXX",
+"tokens": [
+"\u00e6\u00f8\u00e5x",
+"jos\u00e9xxxxx"
+]
+},
+{
+"text": "-0",
+"tokens": []
+},
+{
+"text": "\u0662@\u01c4\u00a0\u0903x:X+\u03c2\u200b\u3000ycX@mail.com\u00bd0x\u2003\u0301\u01c5\u200b_-\u03c3jos\u00e93 _\u001f/\ny:x\u01c4 ",
+"tokens": [
+"ycx",
+"mail",
+"com\u00bd",
+"\u03c3jos\u00e9",
+"x\u01c6"
+]
+},
+{
+"text": "\u200b@mail.com\u00c6\u00d8\u00c5www.\u06630\u001c\u03c2\u001cXXXX_\u00aa\u2003XXXX\u01c4z\u00c9\u001f\u001f",
+"tokens": [
+"mail",
+"com\u00e6\u00f8\u00e5",
+"xxxx_\u00aa",
+"xxxx\u01c6z\u00e9"
+]
+},
+{
+"text": "\uff13\u001c\u0301\u06631\u00ba\uff11jos\u00e9\u00c6\u00d8\u00c5\ufeffxx\u00c6\u00d8\u00c5.30\u001ca\u200bz\u03c3\u03a3\u0903x\u0662\u00df\u03a31\ufb01+\u00aa\u216b",
+"tokens": [
+"jos\u00e9\u00e6\u00f8\u00e5",
+"xx\u00e6\u00f8\u00e5",
+"z\u03c3\u03c2",
+"\u00df\u03c2",
+"\u00aa\u217b"
+]
+},
+{
+"text": "\u216bjos\u00e9/+\u0903\u00ba\uff11c\u00bdx\u00a0x\u001f\ufb01X\u00c6\u00d8\u00c5\u2003\u03c3\u01c4..orgxxx1ya+\u00a0\u00b2\u0662\u0085@mail.com\u00e9\u001f\u30002\u00aa\u01c5",
+"tokens": [
+"\u217bjos\u00e9",
+"c\u00bdx",
+"\ufb01x\u00e6\u00f8\u00e5",
+"\u03c3\u01c6",
+"orgxxx",
+"ya",
+"mail",
+"com\u00e9",
+"\u00aa\u01c6"
+]
+},
+{
+"text": "\nhttp://\uff11_\uff13@mail.com\u0662\u001ccz\u00bd2\u00e9_x2",
+"tokens": [
+"cz\u00bd",
+"\u00e9_x"
+]
+},
+{
+"text": "\nb\ty\u01c5\n\u216b\u00a0\u0662X\u03c2\u01c4_www.\u01c5\u30003@mail.com/jos\u00e9\ufb01\u0663\u00c9:@b\u00f1https://@mail.com\u216b\ufeff",
+"tokens": [
+"y\u01c6",
+"x\u03c2\u01c6_",
+"jos\u00e9\ufb01",
+"b\u00f1"
+]
+},
+{
+"text": "\u001c\u01c5\n@mail.com.org\u03c3.c\u00aaz\u00bd+\u0085\u03c2 \uff12\u001f\u03c2\u0085\u001f/\u03c2\u0662b\u001c@mail.com@\u0662\u0903z\u00a0\u01c5\u2003\u0663.org1\u00a0",
+"tokens": [
+"mail",
+"com",
+"org\u03c3",
+"c\u00aaz\u00bd",
+"mail",
+"com",
+"org"
+]
+},
+{
+"text": "\uff13xx\ufeff\ufb01\u00ba\u00aajos\u00e9\n.org\uff12y\u01c5\u00f1-\u00f1\u216b\u0661\u00c6\u00d8\u00c5\u0661\uff11\uff12\u00a0\u001f\u03c2\uff11",
+"tokens": [
+"xx",
+"\ufb01\u00ba\u00aajos\u00e9",
+"org",
+"y\u01c6\u00f1",
+"\u00f1\u217b",
+"\u00e6\u00f8\u00e5"
+]
+},
+{
+"text": "\u00f1\u0661\u0903z03\ufb01\u216b:2\u00bd\nbhttps://\u001c \u0903\u001f.z",
+"tokens": [
+"\ufb01\u217b",
+"bhttps"
+]
+},
+{
+"text": "\t\u00f1@mail.com\n@\u01c4\u03c3\u01c5XXXX\u001fx\u30003xhttp://\u03c2https://\uff11\ny3\ufb01\u00bd\u00bd\u0301:\u01c5 3\u2003..\u00bd\uff131\u001c0\u0130b\u00e9",
+"tokens": [
+"\u01c6\u03c3\u01c6xxxx",
+"\ufb01\u00bd\u00bd",
+"b\u00e9"
+]
+},
+{
+"text": "/\u00ba\u216b\ufeff\u00c6\u00d8\u00c5b+\u03012:\u200b\u01c4\u3000/\u0130jos\u00e9\u0663\u00aaxx\u3000\uff12\u3000-xx\u00ba\u01c4\u001c\uff13\u00dfX\u0661x\u00a0\u00a0\u200b1\u00852",
+"tokens": [
+"\u00ba\u217b",
+"\u00e6\u00f8\u00e5b",
+"jos\u00e9",
+"\u00aaxx",
+"xx\u00ba\u01c6",
+"\u00dfx"
+]
+},
+{
+"text": "\u01c4-",
+"tokens": []
+},
+{
+"text": "\u001f\u0301xya@0\u00b2\u0130\u00b2 https://\u03c2\t\u00bd+\u00df 30\ufeffb0",
+"tokens": [
+"xya",
+"\u00b2i"
+]
+},
+{
+"text": "\n\uff12\n\u00df\u00aa@\u0663@mail.comhttps://jos\u00e9\u0662_\u03c2\u03a3b\u00c9XXXXz\u0663\u00aab\u01c5\u03c3.",
+"tokens": [
+"\u00df\u00aa"
+]
+},
+{
+"text": "\u3000x",
+"tokens": []
+},
+{
+"text": "b\uff12http://-@mail.com:\u03c2\u0662\u00bd \u00b2/:\u00ba.orgxx\u03c2www.\u2003\u00b2/b\u0085XXXX\u00ba\u00aa2-\u0661\ufeff \u00f11\u00f1\u0661\u0662/\u00df",
+"tokens": [
+"orgxx\u03c2www",
+"xxxx\u00ba\u00aa"
+]
+},
+{
+"text": "\u00aa\u0085.org\u001f\u03a3http://\u03a3XXXX3\uff13\u0301\u0130\u2003 \u0661\u00bd \u03c2\u0903.org/@mail.com",
+"tokens": [
+"org",
+"org",
+"mail",
+"com"
+]
+},
+{
+"text": "\u2003 x\u00f1\u3000\u00bd\uff12xwww.\u00b2\u01c5y\u0903https://\uff13",
+"tokens": [
+"x\u00f1"
+]
+},
+{
+"text": "\u00c6\u00d8\u00c53bX/c3 \u0301\u3000\u06610@mail.com\ty\u00aaX\u001cbXXXX\u00b2\u0662\u03a31+c\uff12\u00df\u00b2\uff13/x\u00a0\u0903-",
+"tokens": [
+"\u00e6\u00f8\u00e5",
+"bx",
+"y\u00aax",
+"bxxxx\u00b2",
+"\u00df\u00b2"
+]
+},
+{
+"text": "1b _ a_jos\u00e9-@.ab @",
+"tokens": [
+"a_jos\u00e9",
+"ab"
+]
+},
+{
+"text": "3\u03a3+\u03a3\u00c9\u0130www.X\u2003\uff13\ufeff\u03c3@0.org.org\u0301@mail.com\u0662\u00ba\uff12\u0085\u00b2\u00bd\ufeff_\u001c",
+"tokens": [
+"\u03c3\u00e9i",
+"mail",
+"com",
+"\u00b2\u00bd"
+]
+},
+{
+"text": " \ufeff.\u00a0\u0085\u200b20\u00aa\u00baxxwww.\u00f1-b-@\nc\uff11\u00aac\u0662\u00a0-",
+"tokens": [
+"\u00aa\u00baxx",
+"\u00aac"
+]
+},
+{
+"text": "\u03c3 @mail.comjos\u00e9https://1\uff13\u00a0\u00b2 \u01c5\u00c6\u00d8\u00c5\u00a0z\n\ufeff1\u00f1.org3\uff11XXXX@mail.comhttps://\u03c3y\u00c9_0\ufb01:0\u001f\ufeff",
+"tokens": [
+"mail",
+"comjos\u00e9",
+"\u01c6\u00e6\u00f8\u00e5"
+]
+},
+{
+"text": "@c@mail.com-\u200b \u01c4y0\u00c9a@mail.com\u00df\u00ba\t\u00bd\u0663\u0301\u00c9\u00851\u00c6\u00d8\u00c5xx\u001f3\u030103x3\u00bd\u03a3y\u00a0\u01c5xx",
+"tokens": [
+"\u01c6y",
+"\u00e9a",
+"mail",
+"com\u00df\u00ba",
+"\u00e6\u00f8\u00e5xx",
+"\u00bd\u03c3y",
+"\u01c6xx"
+]
+},
+{
+"text": "\uff13\u3000\u03c2jos\u00e9\u0085\uff110\u00ba:2XXXX\u0663\u0662ba\u00f1",
+"tokens": [
+"\u03c2jos\u00e9",
+"xxxx",
+"ba\u00f1"
+]
+},
+{
+"text": "\u0661y_\u0301@:\u03a3\u01c4xx1\u200bX\ufb01\u0663",
+"tokens": [
+"y_",
+"\u03c3\u01c6xx",
+"x\ufb01"
+]
+},
+{
+"text": ".\u03c3http://\u00aa\u216b\u00f1\u0301\u0130x c\u216b",
+"tokens": [
+"c\u217b"
+]
+},
+{
+"text": "\u00aa\u03c3\u0663b\u01c5\u0130.org\u2003\uff11",
+"tokens": [
+"\u00aa\u03c3",
+"b\u01c6i",
+"org"
+]
+},
+{
+"text": "\u00ba.xxhttp://\u01c5\u03a3/\u0663\u00c9\u0662ajos\u00e9\uff13c@mail.com2@\t.orghttp://\uff12",
+"tokens": [
+"org"
+]
+},
+{
+"text": "\t\u00bd\uff11\u03a3\u001c\u3000\uff11\u01c4c_3++XXXX\u03c3\uff13z",
+"tokens": [
+"\u01c6c_",
+"xxxx\u03c3"
+]
+},
+{
+"text": ".\u03a3\u00b2_\t",
+"tokens": [
+"\u03c3\u00b2_"
+]
+},
+{
+"text": "jos\u00e9www.\uff12\u00b2\u00c9\ufb01\u0663\uff12\uff11\u0663\u00b2\tjos\u00e9\u00bd/\u3000ax\u001c",
+"tokens": [
+"jos\u00e9",
+"jos\u00e9\u00bd",
+"ax"
+]
+},
+{
+"text": "3\t\u00c9\u200b.x\u00c9b \ufb01\u0661 1:\t\u00df\u00c6\u00d8\u00c53\uff11XXXX\u0661\u03a3\u03c2\ufeffa\u3000\uff12\u0903\uff112\u0663_",
+"tokens": [
+"x\u00e9b",
+"\u00df\u00e6\u00f8\u00e5",
+"xxxx",
+"\u03c3\u03c2"
+]
+},
+{
+"text": "\u03c3\u3000\u216bcy0@mail.com\u01c4c\u00e9\u03c3\t\u00a0\u00f1www.\u001f\u0662\t\u01c5\u0130\u0301 \u216b.orgx http://y\u00df",
+"tokens": [
+"\u217bcy",
+"mail",
+"com\u01c6c\u00e9\u03c3",
+"\u00f1www",
+"\u01c6i",
+"orgx"
+]
+},
+{
+"text": "\u0130\u0662cxxb_.org\uff11\t\u00dfz\u00bdc\u00e9www.:\u0661XXXX",
+"tokens": [
+"cxxb_",
+"org",
+"\u00dfz\u00bdc\u00e9"
+]
+},
+{
+"text": "3\u00c9\u00f1",
+"tokens": [
+"\u00e9\u00f1"
+]
+},
+{
+"text": "\u03a3\u03c3\u0085\u00c9\u001f\u03c3y\u0663\u200b\u0130y\u0130http://0\u00aa\t\u001c\u00df\t",
+"tokens": [
+"\u03c3\u03c3",
+"\u03c3y",
+"yi"
+]
+},
+{
+"text": "\u01c5\ufeffX\ta\u2003@c\u0662b\u03c3\u00ba:jos\u00e9a\u001f.org\u00aa3www.\n-0-\u00c6\u00d8\u00c5\uff12\u00e9\u0130\t\u00ba\u00bd.org jos\u00e9\u00bdXXXXX",
+"tokens": [
+"b\u03c3\u00ba",
+"jos\u00e9a",
+"org\u00aa",
+"www",
+"\u00e6\u00f8\u00e5",
+"\u00e9i",
+"\u00ba\u00bd",
+"org",
+"jos\u00e9\u00bdxxxxx"
+]
+},
+{
+"text": ".-@",
+"tokens": []
+},
+{
+"text": "_\u0301\u00aaX\u00b2\u216bjos\u00e9\uff11\u03a3\u0663\n@mail.comwww.:\u0301.\u00c91\ufb01",
+"tokens": [
+"\u00aax\u00b2\u217bjos\u00e9",
+"mail",
+"com"
+]
+},
+{
+"text": "\u01c5\u001c@mail.com\uff13 3\u0661\uff13",
+"tokens": [
+"mail",
+"com"
+]
+},
+{
+"text": "xx.org2.org.org+\u00f1https://\u2003\uff11+\u01c42\u00df.\n\u30002z\u00e9\u0903\u0903\uff11x\u001f\u06633+\u03c2/\u01c4\u0661\t\u03c3+\u0085\uff12",
+"tokens": [
+"org",
+"org",
+"org",
+"\u00f1https",
+"z\u00e9"
+]
+},
+{
+"text": ".\u03a3",
+"tokens": []
+},
+{
+"text": "\ufeff\u00b2\u0661\u03c30www..\u03c3\t1\u0661:\u216ba\u00c9a\u00b2a\u0663:\uff11+\u2003\ufeff",
+"tokens": [
+"\u217ba\u00e9a\u00b2a"
+]
+},
+{
+"text": "y\u001f",
+"tokens": []
+},
+{
+"text": "\u00ba\u2003\u03a3\u216b\u00a0www.\u2003jos\u00e9\uff13\u001c+/1\n_",
+"tokens": [
+"\u03c3\u217b",
+"www",
+"jos\u00e9"
+]
+},
+{
+"text": "\u216b\u01c5\u00aa\u00a00\uff13\u0662\u00dfXXXX\u00aa\uff11\u01c4\u01c4\u03c3\u00e9\u0662\u0661\u0130\uff13c\u001c",
+"tokens": [
+"\u217b\u01c6\u00aa",
+"\u00dfxxxx\u00aa",
+"\u01c6\u01c6\u03c3\u00e9"
+]
+},
+{
+"text": "www.\u03a30\u216b\u03c32\uff13\uff13 \u01c4\uff11x Xjos\u00e9c\u00e9\u00a0\uff13http://.\uff13.1\u00a0www.https://",
+"tokens": [
+"xjos\u00e9c\u00e9"
+]
+},
+{
+"text": "\u00c6\u00d8\u00c5\u00c9x\uff11\uff11b\u2003\u00f1Xb3\u0130www.y\u01300 \u00e9z\u0661\u00b2http://@mail.com ",
+"tokens": [
+"\u00e6\u00f8\u00e5\u00e9x",
+"\u00f1xb",
+"\u00e9z"
+]
+},
+{
+"text": " \uff12\uff11\u216b .org\u001f1",
+"tokens": [
+"org"
+]
+},
+{
+"text": "_@mail.comx\uff130\ufb01/-\u0085\u0903-\u0663\u001f\u00a0\u03c2a\u0085\u2003www..\u2003\u0661XXXX\ufeff\u0130\ufeff+x0\u00e9 \u0661 \uff13X\u01c4\u00aa\u216b",
+"tokens": [
+"mail",
+"comx",
+"\u03c2a",
+"xxxx",
+"x\u01c6\u00aa\u217b"
+]
+},
+{
+"text": "y\u00a0\u0661\ufeff\u001c\u00ba+\n\u01c4XXXX\uff13\u2003jos\u00e9\n\uff13\u2003www. z",
+"tokens": [
+"\u01c6xxxx",
+"jos\u00e9",
+"www"
+]
+},
+{
+"text": "c\u00b2\n0z\u01c4\uff13\u01c4",
+"tokens": [
+"c\u00b2",
+"z\u01c6"
+]
+},
+{
+"text": "\u0085\u00df2\u001fX\u0661\u00f1\u0301\u00df\u0085",
+"tokens": []
+},
+{
+"text": "@ \t.orgXXXX\u03c2\u216baa.org\u0130\u2003\u00df\u00e9\u0130\u00e9\u00c9.org.org",
+"tokens": [
+"orgxxxx\u03c2\u217baa",
+"orgi",
+"\u00df\u00e9i",
+"\u00e9\u00e9",
+"org",
+"org"
+]
+},
+{
+"text": "2\uff13\u00df\u03c2:",
+"tokens": [
+"\u00df\u03c2"
+]
+},
+{
+"text": "\u03a3\u0661\ufb01x-jos\u00e9x:\u00bd\u00df\u001f\u0903yX1c\ufb01\uff11:\u2003\nxxXXXX\u00aa\u0301\u03c2https://cXXXX",
+"tokens": [
+"\ufb01x",
+"jos\u00e9x",
+"\u00bd\u00df",
+"yx",
+"c\ufb01",
+"xxxxxx\u00aa"
+]
+},
+{
+"text": "\u03a3\u2003\u3000@@XXXX\u001c\u03c2\u0903\uff11\u01c4y\u001cjos\u00e9\u0130\u00c6\u00d8\u00c5\u00a0\u0662\u03a3/x\u216b\u001cxxjos\u00e9\u00aa\ufb01chttp://\ufeff_\u00e9www.0\ufeff\u00c6\u00d8\u00c50@mail.com-",
+"tokens": [
+"\u01c6y",
+"jos\u00e9i",
+"\u00e6\u00f8\u00e5",
+"x\u217b",
+"xxjos\u00e9\u00aa\ufb01c"
+]
+},
+{
+"text": "\u01301\u200b/@mail.com\u0130\u0661\u01c5.\u0301_:\uff13\u001c@mail.com\u00b2",
+"tokens": [
+"mail",
+"comi",
+"mail",
+"com\u00b2"
+]
+},
+{
+"text": "\u00a0y\u00c9\ufeffX\u00f1\u0130_http://\u001c\u3000www.\uff11\u3000 ",
+"tokens": [
+"y\u00e9",
+"x\u00f1i",
+"_http"
+]
+},
+{
+"text": " y\u03a3\u00f1\ufb01\u0661\u0661_\u00e9z\u00b2\ufeff\u0661",
+"tokens": [
+"y\u03c3\u00f1\ufb01",
+"_\u00e9z\u00b2"
+]
+},
+{
+"text": "\u0662\ufb01\u0903https://\u0661\u00aa.org\u00aa\ufb01\u001f\u001c_\uff11\ufb01 XXXX\u001c\u00aa \u00c9\uff11. \u00a0 1www.+\u00ba\u00b2\uff13\u00dfhttps://-",
+"tokens": []
+},
+{
+"text": "\uff13\uff11c.\t/2X\ufb01\u00ba\u03a3XXXXXXXX@3\t\u0663\u00c9\u00b2\u00df\ufb01\u0663\u200bxx\u0663",
+"tokens": [
+"x\ufb01\u00ba\u03c3xxxxxxxx",
+"\u00e9\u00b2\u00df\ufb01",
+"xx"
+]
+},
+{
+"text": "0.\u0903\u0301\u3000\u00f1",
+"tokens": []
+},
+{
+"text": ".orgy \u00b2\u2003\u00c6\u00d8\u00c5\u03c3",
+"tokens": [
+"orgy",
+"\u00e6\u00f8\u00e5\u03c3"
+]
+},
+{
+"text": "jos\u00e9\u001f\u00ba+@\u216b\u2003b\u03c2\u06632\u00ba\u0903/\u3000\u03c3a\u00c9\u001c",
+"tokens": [
+"jos\u00e9",
+"b\u03c2",
+"\u03c3a\u00e9"
+]
+},
+{
+"text": "z\u00aa\u01c5\u06611",
+"tokens": [
+"z\u00aa\u01c6"
+]
+},
+{
+"text": "_",
+"tokens": []
+},
+{
+"text": "\u00a0\u0661\u3000//c\u200b\u001c\u0085 .\ufb01\u00e9 \u0662jos\u00e9\u0301@mail.com\uff132\u00c9\u00e9:\u00ba\u0663z\u03a31\uff11X",
+"tokens": [
+"\ufb01\u00e9",
+"jos\u00e9",
+"mail",
+"com",
+"\u00e9\u00e9",
+"z\u03c2"
+]
+},
+{
+"text": "z\u03a3\u001c\u0662\u0130@/2-xx-\u01c4z\u0301\u00a0\uff11c\u2003\u00e9\u0903/\uff12\u00c9\u0130\u200b\u200b@mail.com\u001c\u00ba\ufeff\u01c5\u00bdxx",
+"tokens": [
+"z\u03c2",
+"\u01c6z",
+"\u00e9i",
+"mail",
+"com",
+"\u01c6\u00bdxx"
+]
+},
+{
+"text": "2http://\u00aa\u0301http://\u0085zhttp://\u00df\u01c5x@mail.com\u0130\u01c4\u01c4\u0903@\u00c9\u0085\u00e9\u00a0\u013022+\u0663\u0903\u0662:Xwww.:\u00ba\u001ca\u30001\tz",
+"tokens": []
+},
+{
+"text": "y +\uff11\u0903\uff123\u0301\uff12\u03a3\u001c:\u200b\uff11",
+"tokens": []
+},
+{
+"text": "\u001f\u00a0c.x\uff13\u00a0X1\u00e9\u0661\u03c320",
+"tokens": []
+},
+{
+"text": "3\u3000a\u01c4\u03c2https://\uff11\t\u0663\u0130\u2003http://\uff12\ufb01\u0085\u03a3\u00b2\u0301@mail.comhttp://\u3000jos\u00e93\u03c2\uff11\u00c9 \u0130\u001f\u00f1XXXXxxzXXXXa",
+"tokens": [
+"a\u01c6\u03c2",
+"\u03c3\u00b2",
+"mail",
+"comhttp",
+"jos\u00e9",
+"\u00f1xxxxxxzxxxxa"
+]
+},
+{
+"text": "https://\u00e9XXXX z_-\uff11www.\u216b0\u0903 \u001f\u01c4\u00a0b\u00a0\u0903 \u00aa\u00a0\ufeff\uff13\u00c6\u00d8\u00c5\u00bd.org/\ufb012\u00b2",
+"tokens": [
+"z_",
+"\u00e6\u00f8\u00e5\u00bd",
+"org"
+]
+},
+{
+"text": "\u00dfc\u200b\t2 jos\u00e9c1z",
+"tokens": [
+"\u00dfc",
+"jos\u00e9c"
+]
+},
+{
+"text": "\uff12\u00c6\u00d8\u00c5\u00f1https:// bz/\u00f1 \u00c9@\u00aa\u00e9x3\uff13https://\u0662\t:\u03a3\u03a3X:a\u0085\u0301",
+"tokens": [
+"\u00e6\u00f8\u00e5\u00f1https",
+"bz",
+"\u00aa\u00e9x",
+"\u03c3\u03c3x"
+]
+},
+{
+"text": "\u03a3\u216bhttp://\u00aa\u00c6\u00d8\u00c5z\u03c3\u03c3\t/\u2003\u0903z\u01c5https://",
+"tokens": [
+"\u03c3\u217b",
+"z\u01c6https"
+]
+},
+{
+"text": "c\u0085\u3000 z\u2003X\u00aa\u01c4.jos\u00e9\u00bayXXXX@\u0661:\u01c4\u200b\u00c6\u00d8\u00c5",
+"tokens": [
+"x\u00aa\u01c6",
+"jos\u00e9\u00bayxxxx",
+"\u00e6\u00f8\u00e5"
+]
+},
+{
+"text": "\u0130www.:\u03c3jos\u00e9\u00ba\u00f1",
+"tokens": []
+},
+{
+"text": "\u00a0@xx\u0085yhttps://3\uff13",
+"tokens": []
+}
+]
