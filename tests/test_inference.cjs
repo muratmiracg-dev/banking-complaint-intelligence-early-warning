@@ -1,6 +1,6 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
-const {classify} = require('../web/inference.js');
+const {classify, tokens} = require('../web/inference.js');
 const model = JSON.parse(fs.readFileSync('artifacts/model.json','utf8'));
 const cases = JSON.parse(fs.readFileSync('tests/inference_cases.json','utf8'));
 let comparisons=0;
@@ -13,6 +13,11 @@ for(const example of cases){
     comparisons++;
   }
 }
+// Python's regex classes are Unicode-aware; the browser must tokenise exactly like it.
+const tokenCases = JSON.parse(fs.readFileSync('tests/tokenization_cases.json','utf8'));
+for(const example of tokenCases){
+  assert.deepEqual(tokens(example.text), example.tokens, JSON.stringify(example.text));
+}
 assert.throws(()=>classify(model,'no'),/five words/);
 assert.throws(()=>classify(model,'qqzv qqzv qqzv qqzv qqzv'),/recognized vocabulary/);
-console.log(`${comparisons} browser/Python model comparisons passed; invalid inputs rejected.`);
+console.log(`${comparisons} browser/Python model comparisons and ${tokenCases.length} tokenisation cases passed; invalid inputs rejected.`);
