@@ -3,8 +3,9 @@
 The checks raise ArtifactValidationError explicitly instead of using ``assert``, so they
 still run under ``python -O`` / ``PYTHONOPTIMIZE``, which strip assert statements.
 """
+import csv
 import json
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from .alerts import bh_adjust, score_series
@@ -49,12 +50,13 @@ def validate_artifacts(root: Path = ROOT):
         _require(alert['observed'] >= 5 and alert['lift'] >= 1.5 and alert['score'] >= 3 and alert['q'] <= .05,
                  f"Alert {alert.get('id', '?')} does not meet the published alert thresholds")
     _validate_monitoring(report)
+    _validate_csv_exports(root, report)
     for name, key in [('data.js', 'REPORT'), ('model.js', 'MODEL')]:
         js = (root/'web'/name).read_text()
         value = json.loads(js[len('window.'+key+' = '):].strip().removesuffix(';'))
         _require(value == (report if key == 'REPORT' else model), f'{name} stale')
     print('Artifact validation passed: counts, matrices, gates, recomputed monitoring, model shape, '
-          'public data and browser copies')
+          'CSV exports, public data and browser copies')
     return True
 
 
@@ -116,3 +118,71 @@ def _validate_monitoring(report):
         _require(alert.get('id') == f'EW-{index:03d}'
                  and alert.get('severity') == ('High' if alert['score'] >= 5 else 'Review'),
                  f"Alert {alert.get('id', '?')} identifier or severity is not reproducible")
+
+
+def _read_csv(root, name):
+    with open(root/'artifacts'/name, newline='', encoding='utf-8') as handle:
+        return list(csv.DictReader(handle))
+
+
+def _cell(value, published):
+    """Compare one CSV cell with the report value it was exported from."""
+    if isinstance(published, bool):
+        return value == str(published)
+    if isinstance(published, (int, float)):
+        try:
+            return _same(value, published)
+        except ValueError:
+            return False
+    return value == str(published)
+
+
+def _validate_csv_exports(root, report):
+    """Check the committed CSV exports against report.json.
+
+    The CSVs are the files analysts open first, yet nothing compared them with the
+    report: a rebuild that refreshed report.json but not a CSV, or a hand-edited CSV,
+    passed validation. Predictions carry the test-split labels, so the published
+    confusion matrices and accuracies are recomputed from them as well.
+    """
+    for name, rows in [('weekly_counts.csv', report['weekly']),
+                       ('product_issue_matrix.csv', report['matrix']),
+                       ('alerts.csv', report['alerts'])]:
+        exported = _read_csv(root, name)
+        _require(len(exported) == len(rows), f'{name} row count does not match report.json')
+        for index, (got, want) in enumerate(zip(exported, rows), start=1):
+            _require(list(got) == list(want) and all(_cell(got[k], want[k]) for k in want),
+                     f'{name} row {index} does not match report.json')
+    predictions = _read_csv(root, 'predictions.csv')
+    _require(len(predictions) == report['summary']['modeled_narratives'],
+             'predictions.csv row count does not match the modeled narratives')
+    _require(Counter(row['split'] for row in predictions) == Counter(report['splits']['split_counts']),
+             'predictions.csv split counts do not match report.json')
+    test = [row for row in predictions if row['split'] == 'test']
+    for target in ['product', 'issue']:
+        published = report['models'][target]
+        classes = published['classes']
+        index = {name: i for i, name in enumerate(classes)}
+        matrix = [[0] * len(classes) for _ in classes]
+        for row in test:
+            # Issues outside the modeled classes are scored as "Other issue", as in training.
+            actual = row[target] if row[target] in index else 'Other issue'
+            predicted = row[f'predicted_{target}']
+            _require(actual in index and predicted in index,
+                     f'predictions.csv has a {target} label outside the published classes')
+            matrix[index[actual]][index[predicted]] += 1
+        _require(matrix == published['test']['confusion_matrix'],
+                 f'{target} test confusion matrix is not reproducible from predictions.csv')
+        correct = sum(matrix[i][i] for i in range(len(classes)))
+        _require(_same(correct / len(test), published['test']['accuracy']),
+                 f'{target} test accuracy is not reproducible from predictions.csv')
+    by_id = {row['id']: row for row in predictions}
+    for record in report['records']:
+        row = by_id.get(str(record['id']))
+        if row is None:
+            _require(record['split'] == 'not modeled' and record['prediction'] == '',
+                     f"Preview record {record['id']} has a prediction but no predictions.csv row")
+            continue
+        _require(row['split'] == record['split'] and row['predicted_issue'] == record['prediction']
+                 and abs(float(row['issue_confidence']) - record['confidence']) <= 5e-5,
+                 f"Preview record {record['id']} does not match predictions.csv")
