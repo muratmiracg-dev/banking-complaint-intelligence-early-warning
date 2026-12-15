@@ -113,7 +113,10 @@ node tests/test_inference.cjs
 `validate` needs no source narratives. Besides count, matrix and browser-copy
 reconciliation, it recomputes every published monitoring statistic (baseline, p-value,
 standardized score, lift, CUSUM, weekly BH q-value) and the full alert list from the
-published weekly counts, so a stale or edited alert table fails the check.
+published weekly counts, so a stale or edited alert table fails the check. It also
+compares the CSV exports (`weekly_counts`, `product_issue_matrix`, `alerts`, `predictions`)
+with `report.json` and recomputes both test confusion matrices and accuracies from
+`predictions.csv`.
 
 The Python tests cover source validation, duplicate handling, temporal boundaries, past-only monitoring, multiplicity adjustment, CSV safety and the local API. JavaScript checks compare portable predictions with Python. The browser smoke test checks navigation, filtering, dialogs, inference and mobile width:
 
